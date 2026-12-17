@@ -1,0 +1,246 @@
+[
+  {
+    "id": "T01",
+    "reviewId": "MG-C46EBC13",
+    "request": {
+      "team": "SYN-Maple",
+      "applicant": "ST-581",
+      "people": "5",
+      "purpose": "比較 2025 年兩季虛構住院資料中各診斷大類的出院人次，只需季度與診斷大類。",
+      "dataset": "住院診斷紀錄",
+      "sensitivity": "敏感",
+      "deid": "是",
+      "account": "個別帳號",
+      "source": "指定研究 VPN",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-01T09:00",
+      "end": "2026-10-04T09:00",
+      "reason": "",
+      "ai": "否",
+      "environment": "",
+      "audit": "是"
+    }
+  },
+  {
+    "id": "T02",
+    "reviewId": "MG-60EEF418",
+    "request": {
+      "team": "SYN-Maple",
+      "applicant": "ST-581",
+      "people": "5",
+      "purpose": "比較 2025 年兩季虛構住院資料中各診斷大類的出院人次，只需季度與診斷大類。",
+      "dataset": "住院診斷紀錄",
+      "sensitivity": "敏感",
+      "deid": "是",
+      "account": "共用帳號",
+      "source": "指定研究 VPN",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-01T09:00",
+      "end": "2026-10-04T09:00",
+      "reason": "",
+      "ai": "否",
+      "environment": "",
+      "audit": "是"
+    }
+  },
+  {
+    "id": "T03",
+    "reviewId": "MG-737BD963",
+    "request": {
+      "team": "SYN-Pine",
+      "applicant": "ST-273",
+      "people": "2",
+      "purpose": "計算虛構檢驗結果中 2025 年各月份的檢體退件比例，以月份、退件與否為分析欄位。",
+      "dataset": "檢驗結果",
+      "sensitivity": "敏感",
+      "deid": "是",
+      "account": "個別帳號",
+      "source": "指定研究 VPN",
+      "permissions": [
+        "讀取",
+        "下載",
+        "修改",
+        "刪除"
+      ],
+      "start": "2026-10-11T13:30",
+      "end": "2026-10-12T13:30",
+      "reason": "",
+      "ai": "否",
+      "environment": "",
+      "audit": "是"
+    }
+  },
+  {
+    "id": "T04",
+    "reviewId": "MG-D40D4565",
+    "request": {
+      "team": "SYN-Maple",
+      "applicant": "ST-581",
+      "people": "5",
+      "purpose": "比較 2025 年兩季虛構住院資料中各診斷大類的出院人次，只需季度與診斷大類。",
+      "dataset": "住院診斷紀錄",
+      "sensitivity": "敏感",
+      "deid": "是",
+      "account": "個別帳號",
+      "source": "指定研究 VPN",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-01T09:00",
+      "end": "2026-10-04T09:01",
+      "reason": "待補",
+      "ai": "否",
+      "environment": "",
+      "audit": "是"
+    }
+  },
+  {
+    "id": "T05",
+    "reviewId": "MG-81C47847",
+    "request": {
+      "team": "SYN-Maple",
+      "applicant": "ST-581",
+      "people": "5",
+      "purpose": "比較 2025 年兩季虛構住院資料中各診斷大類的出院人次，只需季度與診斷大類。",
+      "dataset": "住院診斷紀錄",
+      "sensitivity": "敏感",
+      "deid": "是",
+      "account": "個別帳號",
+      "source": "無來源限制",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-01T09:00",
+      "end": "2026-10-04T09:00",
+      "reason": "",
+      "ai": "否",
+      "environment": "",
+      "audit": "是"
+    }
+  },
+  {
+    "id": "T06",
+    "reviewId": "MG-48D1B53B",
+    "request": {
+      "team": "SYN-Wave",
+      "applicant": "ST-692",
+      "people": "3",
+      "purpose": "以院內生成式 AI 將 2025 年上半年虛構病歷文字摘要的主訴分類，逐筆覆核分類後彙整人次。",
+      "dataset": "病歷文字摘要",
+      "sensitivity": "高度敏感",
+      "deid": "否",
+      "account": "個別帳號",
+      "source": "指定院內 IP",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-17T08:00",
+      "end": "2026-10-18T16:00",
+      "reason": "",
+      "ai": "是",
+      "environment": "院內受控環境",
+      "audit": "是"
+    }
+  },
+  {
+    "id": "T07",
+    "reviewId": "MG-76AC45BF",
+    "request": {
+      "team": "SYN-Reed",
+      "applicant": "ST-547",
+      "people": "2",
+      "purpose": "用外部生成式 AI 整理 2025 年虛構門診統計摘要，根據月份和總人次草擬季節趨勢說明。",
+      "dataset": "門診統計摘要",
+      "sensitivity": "一般",
+      "deid": "是",
+      "account": "個別帳號",
+      "source": "指定院內 IP",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-17T08:00",
+      "end": "2026-10-17T16:00",
+      "reason": "",
+      "ai": "是",
+      "environment": "未確認的外部 AI",
+      "audit": "是"
+    }
+  },
+  {
+    "id": "T08",
+    "reviewId": "MG-D13042CC",
+    "request": {
+      "team": "SYN-Maple",
+      "applicant": "ST-581",
+      "people": "5",
+      "purpose": "比較 2025 年兩季虛構住院資料中各診斷大類的出院人次，只需季度與診斷大類。",
+      "dataset": "住院診斷紀錄",
+      "sensitivity": "敏感",
+      "deid": "是",
+      "account": "個別帳號",
+      "source": "指定研究 VPN",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-01T09:00",
+      "end": "2026-10-04T09:00",
+      "reason": "",
+      "ai": "否",
+      "environment": "",
+      "audit": "否"
+    }
+  },
+  {
+    "id": "T09",
+    "reviewId": "MG-33D55076",
+    "request": {
+      "team": "SYN-Orbit",
+      "applicant": "",
+      "people": "2",
+      "purpose": "按檢傷級別比較 2025 年第三季虛構急診就醫紀錄的候診時數中位數。",
+      "dataset": "急診就醫紀錄",
+      "sensitivity": "敏感",
+      "deid": "是",
+      "account": "個別帳號",
+      "source": "",
+      "permissions": [
+        "讀取"
+      ],
+      "start": "2026-10-01T09:00",
+      "end": "",
+      "reason": "",
+      "ai": "否",
+      "environment": "",
+      "audit": ""
+    }
+  },
+  {
+    "id": "T10",
+    "reviewId": "MG-9C383F28",
+    "request": {
+      "team": "SYN-Lake",
+      "applicant": "ST-746",
+      "people": "4",
+      "purpose": "統計 2025 年上半年虛構出院病歷摘要的主訴分布。每份摘要都會送進生成式人工智慧模型產生分類標籤，再由研究員覆核。",
+      "dataset": "病歷文字摘要",
+      "sensitivity": "高度敏感",
+      "deid": "否",
+      "account": "共用帳號",
+      "source": "無來源限制",
+      "permissions": [
+        "讀取",
+        "下載"
+      ],
+      "start": "2026-10-12T09:00",
+      "end": "2026-10-16T09:00",
+      "reason": "四位研究員將連續四日交叉核對分類，分段會中斷配對，預計 10 月 16 日上午 9 時完成。",
+      "ai": "否",
+      "environment": "",
+      "audit": "否"
+    }
+  }
+]

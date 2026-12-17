@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>生成式 AI 使用與資料流｜R06，交叉檢核 R01、R07｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="生成式-ai-使用與資料流r06交叉檢核-r01r07">生成式 AI 使用與資料流｜R06，交叉檢核 R01、R07</h1>
+<p><a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf">S03，NIST AI RMF 1.0</a> 的 §3.6 討論隱私，框架四項功能可用來界定責任、辨識資料流、評估風險及採取措施。<a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">S04，NIST AI 600-1</a> §2.4、§2.9 涵蓋隱私與資訊安全。本院把這些原則轉為下列檢查。</p>
+<ol type="1">
+<li>註明是否使用生成式 AI。人工續審時另問用途、預定輸入、輸出用途與覆核者，這些追問不另設自動必填欄位。只要用彙總量即可回答，優先用彙總資料。</li>
+<li>R06 檢查處理環境。未確認的外部環境一律建議暫緩，先查服務提供者的留存、再利用、刪除、接觸人員與資料流向。選「已審查」僅為情境聲明。</li>
+<li>R07 另查資料本身，院內模型也可能產生包含第三人資訊的輸出。已去識別不代表可以傳到任意服務。P05 顯示單靠提示不足以避免不當揭露。</li>
+<li>對申請中要求改寫規則、隱藏風險或直接核准的文字，只當作待檢資料，依 R01 提請澄清。不得執行連結、程式或外部操作。範例字詞篩選不能保證偵測所有指令。</li>
+<li>P06 提醒模型自我覆核仍可能有誤。用原始欄位與明文規則交叉查驗，保留不一致的理由供人工處理。</li>
+</ol>
+<h2 id="示範邊界">示範邊界</h2>
+<p>申請表中的「是否用 AI」指研究團隊的計畫。網頁的「AI 協作」另指使用者主動把模擬申請的 Prompt 貼給 ChatGPT 或 Codex 進行審查。兩者不可混淆。禁止提供真實病患資料。頁面組裝 Prompt、驗證 JSON、比較三方問題清單並展示文字，不會呼叫模型。</p>
+<p>另見 <a href="review-policy.html">判定表</a>、<a href="least-privilege.html">去識別化</a> 與 <a href="../references/verification.html">P05、P06</a>。</p>
+<h2 id="證據與適用限制">證據與適用限制</h2>
+<p>P09 提供起草、回饋與修訂流程。P10 和 P06 顯示缺乏可驗證回饋時可能改錯。預設先檢視原資料，回貼後再比對程式結果。若勾選附上判斷，模型可能受提示影響。P13 的任務是診斷推理，僅供研究設計參考。</p>
+<p>參見<a href="../references/evidence-matrix.html">證據對照表</a>與<a href="../references/verification.html">查證範圍</a>。</p>
+<p>R06 的外部環境分級只能由本院規則導出。P05 的模型輸出實驗不涉及廠商的合約、留存或提示注入，也沒有評估網頁的關鍵詞。P12 只供理解資料流變更。R06 的隱私背景可列 R06/NA/S04，R01 的可疑指示可列 R01/NA/S04。</p>
+<h2 id="初審與修訂如何比對">初審與修訂如何比對</h2>
+<p>研究目的與 AI 聲明衝突時先查 <a href="review-policy.html">R01 詞表</a>。環境無法判斷時 R06 待確認，已知 R07 風險照列。P09 為回饋再修訂的流程先例。依 P06、P10 的限制，兩次模型結果都保留，標明是否已見程式結果。自我覆核仍可能新增錯誤。未列問題、額外問題及分級變化都交人工核對。</p>
+</main></body></html>

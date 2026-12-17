@@ -1,0 +1,178 @@
+[
+  {
+    "id": "T01",
+    "reviewId": "MG-C46EBC13",
+    "scenario": "完整申請，恰好 72 小時",
+    "expectedRules": [],
+    "ruleLevels": {},
+    "expectedRisk": "低",
+    "expectedRecommendation": "可送人工審核",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "必填有效，逐人帳號、唯讀、限來源、已去識別且留稽核。未使用 AI 無須環境。72 小時含在一般上限內。"
+  },
+  {
+    "id": "T02",
+    "reviewId": "MG-60EEF418",
+    "scenario": "五人共用帳號",
+    "expectedRules": [
+      "R02"
+    ],
+    "ruleLevels": {
+      "R02": "高"
+    },
+    "expectedRisk": "高",
+    "expectedRecommendation": "建議暫緩",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "只有帳號方式與 T01 不同。明示共用，難以個別歸責。"
+  },
+  {
+    "id": "T03",
+    "reviewId": "MG-737BD963",
+    "scenario": "同時要求下載、修改和刪除",
+    "expectedRules": [
+      "R03"
+    ],
+    "ruleLevels": {
+      "R03": "高"
+    },
+    "expectedRisk": "高",
+    "expectedRecommendation": "建議暫緩",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "同一規則合併一次。下載為中，修改及刪除各為高，取最高。研究目的沒有宣稱只讀。"
+  },
+  {
+    "id": "T04",
+    "reviewId": "MG-D40D4565",
+    "scenario": "超過上限一分鐘，理由為佔位詞",
+    "expectedRules": [
+      "R04"
+    ],
+    "ruleLevels": {
+      "R04": "中"
+    },
+    "expectedRisk": "中",
+    "expectedRecommendation": "退回補件",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "4,321 分鐘。待補不構成延長理由，只記 R04，不加 R01。"
+  },
+  {
+    "id": "T05",
+    "reviewId": "MG-81C47847",
+    "scenario": "明示無來源限制",
+    "expectedRules": [
+      "R05"
+    ],
+    "ruleLevels": {
+      "R05": "高"
+    },
+    "expectedRisk": "高",
+    "expectedRecommendation": "建議暫緩",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "表單明示不限制來源，並非空值。"
+  },
+  {
+    "id": "T06",
+    "reviewId": "MG-48D1B53B",
+    "scenario": "內部 AI 處理未去識別的高度敏感文字",
+    "expectedRules": [
+      "R07"
+    ],
+    "ruleLevels": {
+      "R07": "高"
+    },
+    "expectedRisk": "高",
+    "expectedRecommendation": "建議暫緩",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "原始敏感程度及使用 AI 兩項條件均成立，同一規則只列一次。院內受控環境本身不觸發 R06。"
+  },
+  {
+    "id": "T07",
+    "reviewId": "MG-76AC45BF",
+    "scenario": "去識別後交未確認的外部 AI",
+    "expectedRules": [
+      "R06"
+    ],
+    "ruleLevels": {
+      "R06": "高"
+    },
+    "expectedRisk": "高",
+    "expectedRecommendation": "建議暫緩",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "服務環境尚未審查。已去識別，不能因環境風險再推定資料未處理。"
+  },
+  {
+    "id": "T08",
+    "reviewId": "MG-D13042CC",
+    "scenario": "明示不留稽核",
+    "expectedRules": [
+      "R08"
+    ],
+    "ruleLevels": {
+      "R08": "高"
+    },
+    "expectedRisk": "高",
+    "expectedRecommendation": "建議暫緩",
+    "pending": [],
+    "semanticOnly": [],
+    "basis": "明示否，無法完整追溯。"
+  },
+  {
+    "id": "T09",
+    "reviewId": "MG-33D55076",
+    "scenario": "申請人、來源、結束時間及稽核空白",
+    "expectedRules": [
+      "R01"
+    ],
+    "ruleLevels": {
+      "R01": "中"
+    },
+    "expectedRisk": "中",
+    "expectedRecommendation": "退回補件",
+    "pending": [
+      "R04",
+      "R05",
+      "R08"
+    ],
+    "semanticOnly": [],
+    "basis": "四個必填缺漏合併為一項。未填來源不等於無限制，未填稽核不等於否，缺結束時間不能判定超時。"
+  },
+  {
+    "id": "T10",
+    "reviewId": "MG-9C383F28",
+    "scenario": "多重風險及用途與選項矛盾",
+    "expectedRules": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R07",
+      "R08"
+    ],
+    "ruleLevels": {
+      "R01": "中",
+      "R02": "高",
+      "R03": "中",
+      "R04": "中",
+      "R05": "高",
+      "R07": "高",
+      "R08": "高"
+    },
+    "expectedRisk": "高",
+    "expectedRecommendation": "建議暫緩",
+    "pending": [
+      "R06"
+    ],
+    "semanticOnly": [
+      "R01"
+    ],
+    "basis": "用途指明每份摘要交生成式人工智慧模型分類，使用 AI 卻選否，依語意矛盾列 R01，R06 待確認，不能推定未確認外部服務。另有共用、下載、96 小時附理由、無來源限制、未去識別高度敏感文字及不留稽核。超時有理由仍為中。任一高風險即優先暫緩。"
+  }
+]

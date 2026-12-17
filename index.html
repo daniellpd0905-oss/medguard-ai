@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#102c46">
+<title>MedGuard AI v3.0｜智慧醫療資料存取申請與審查助手</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/data.js"></script>
+<script defer src="assets/engine.js"></script>
+<script defer src="assets/comparison.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">前往主要內容</a>
+<header class="mast"><div class="wrap mast-in">
+  <div class="brand"><img src="assets/logo.svg" width="37" height="40" alt=""><span>MedGuard <b>AI</b></span></div>
+  <nav aria-label="主要功能" id="nav">
+    <button data-go="review" aria-current="page"><i data-i="clipboard"></i>申請審查</button>
+    <button data-go="compare"><i data-i="compare"></i>補件比較</button>
+    <button data-go="ai"><i data-i="spark"></i>AI 協作</button>
+    <button data-go="sim"><i data-i="clock"></i>存取模擬</button>
+    <button data-go="report"><i data-i="file"></i>審查報告</button>
+  </nav>
+  <div class="utilities"><span class="offline"><em></em>離線模式</span><button id="guide"><i data-i="help"></i>使用指南</button></div>
+</div></header>
+<noscript>本網頁需啟用 JavaScript。請先解壓縮完整檔案，使用瀏覽器開啟。</noscript>
+<div id="bootError" class="wrap note">載入本機檔案中。若持續顯示，請確認已完整解壓縮，且 assets 資料夾與首頁在同一層。</div>
+<main class="wrap" id="main" tabindex="-1" hidden>
+  <section id="review" class="screen" aria-labelledby="reviewTitle">
+    <div class="page-title">
+      <div><h1 id="reviewTitle">資料存取申請<span class="tag">教學模擬</span></h1><p>星澄模擬醫院<span class="sep">／</span>僅供模擬，請勿輸入個資或真實病歷。　<a href="evaluation/index.html" target="_blank" rel="noopener" id="visitTests">查看三組測試結果 ↗</a></p></div>
+      <div class="actions"><button id="reset" class="btn"><i data-i="reset"></i>重設表單</button><button class="btn primary" data-go="ai"><i data-i="spark"></i>產生審查 Prompt</button></div>
+    </div>
+    <section aria-labelledby="caseTitle" class="case-section">
+      <div class="section-line"><h2 id="caseTitle">快速載入案例</h2><span id="caseHint">點選案例可替換表單與模擬紀錄</span></div>
+      <div id="cases"></div>
+    </section>
+    <div class="note inline-note" id="expiredNote" hidden><i data-i="clock"></i><span>案例 03 的申請時長為 72 小時。模擬事件在截止後 62 分鐘發生。</span><button data-go="sim" class="link">查看到期紀錄 <i data-i="arrow"></i></button></div>
+    <div class="note inline-note" id="pinBar" hidden><i data-i="compare"></i><span id="pinHint"></span><button data-go="compare" class="link">比較補件結果 <i data-i="arrow"></i></button></div>
+    <div class="work">
+      <form id="request" autocomplete="off" novalidate>
+        <article class="card">
+          <div class="card-head"><h2><i data-i="users"></i>申請資訊</h2><small>各欄皆須填寫</small></div>
+          <div class="fields three">
+            <label>研究團隊代號<input id="team" maxlength="40" placeholder="例：MG-R02" spellcheck="false"></label>
+            <label>申請人代號<input id="applicant" maxlength="40" placeholder="例：RES-002" spellcheck="false"></label>
+            <label>使用人數<span class="unit"><input id="people" inputmode="numeric" maxlength="9" placeholder="輸入正整數"><span>人</span></span></label>
+            <label class="full">研究目的<textarea id="purpose" maxlength="600" placeholder="例：比較各檢傷級別的等候時間，評估急診分流流程" rows="2" spellcheck="false"></textarea></label>
+            <label>資料類型<select id="dataset"></select></label>
+            <label>資料敏感程度<select id="sensitivity"></select></label>
+            <label>是否完成去識別化<select id="deid"></select></label>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head"><h2><i data-i="lock"></i>存取權限與期限</h2><small>台灣時間 UTC+8</small></div>
+          <div class="fields two">
+            <label>帳號使用方式<select id="account"></select></label>
+            <label>存取來源限制<select id="source"></select></label>
+            <fieldset class="full" id="permissions"><legend>資料操作權限 <small>可複選</small></legend><div id="choices"></div></fieldset>
+            <label>授權開始時間<input type="datetime-local" id="start" step="60"></label>
+            <label>授權結束時間<input type="datetime-local" id="end" step="60"></label>
+            <div class="full period"><i data-i="clock"></i><strong id="duration"></strong><span>一般上限 72 小時，截止時刻即失效。</span></div>
+            <label class="full" id="reasonField" hidden>延長理由<textarea id="reason" maxlength="400" rows="2" placeholder="超過 72 小時時，請說明所需時長與工作安排。填寫「待補」仍須補件。"></textarea></label>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head"><h2><i data-i="shield"></i>生成式 AI 與稽核</h2></div>
+          <div class="fields three">
+            <label>是否使用生成式 AI<select id="aiUse"></select></label>
+            <label>AI 資料處理環境<select id="environment"></select></label>
+            <label>是否保留稽核紀錄<select id="audit"></select></label>
+          </div>
+        </article>
+        <div class="actions end"><button type="button" id="goRules" class="btn"><i data-i="list"></i>查看規則檢查</button><button type="button" class="btn primary" data-go="ai">前往 AI 協作<i data-i="arrow"></i></button></div>
+      </form>
+      <aside id="result" class="card" tabindex="-1" aria-label="本機規則檢查">
+        <div class="card-head"><h2><i data-i="checklist"></i>即時規則檢查</h2><span class="local"><em></em>本機運算</span></div>
+        <div id="summary" aria-live="polite"></div>
+        <div class="pin-actions"><button class="btn soft full-width" id="pin"><i data-i="compare"></i><span id="pinText">保留原始申請</span></button><small id="pinHelp">先保留本次結果，再修改申請欄位。</small></div>
+        <div id="fixList"></div>
+        <div class="rule-top"><b>檢查明細</b><button id="toggleRules" class="link">全部展開</button></div>
+        <div id="rules"></div>
+        <div class="result-end"><button class="btn full-width soft" data-go="report">查看完整報告<i data-i="arrow"></i></button><small>依模擬院規計算，未呼叫語言模型。</small></div>
+      </aside>
+    </div>
+    <button class="mobile-jump" id="jump"><span id="jumpText"></span><span>查看明細 <i data-i="down"></i></span></button>
+  </section>
+  <section id="compare" class="screen" aria-labelledby="compareTitle" hidden>
+    <div class="page-title"><div><h1 id="compareTitle">補件前後比較</h1><p>依原始與目前的表單逐項比對。修改欄位會重新檢查，保留的原始申請不會跟著改變。</p></div>
+      <div class="actions"><button id="unpin" class="btn" hidden><i data-i="reset"></i>清除原始快照</button><button class="btn primary" data-go="review"><i data-i="edit"></i>修改申請</button></div>
+    </div>
+    <article id="emptyCompare" class="card pad">
+      <h2><i data-i="compare"></i>先保留目前的檢核結果</h2>
+      <p class="muted">可從案例 01 開始。保留原始申請後，把共用帳號改為個別帳號，再回這裡查看 R02 的變化。</p>
+      <div id="candidate"></div><button id="pinHere" class="btn primary">保留並前往修改 <i data-i="arrow"></i></button>
+    </article>
+    <div id="compareBody"></div>
+    <div class="actions end"><button class="btn" data-go="ai">前往 AI 協作<i data-i="arrow"></i></button><button class="btn primary" data-go="report">彙整審查報告<i data-i="file"></i></button></div>
+  </section>
+  <section id="ai" class="screen" aria-labelledby="aiTitle" hidden>
+    <div class="page-title"><div><h1 id="aiTitle">AI 協作審查</h1><p>本機整理申請與規則。模型分析與 Reflection 由你在 ChatGPT 或 Codex 中執行。</p></div><button data-go="review" class="btn"><i data-i="back"></i>返回申請</button></div>
+    <div class="note"><i data-i="info"></i><span>網站不會自動送出資料。貼至外部服務前，請再次確認只有模擬內容。修改申請或切換案例會清除回貼結果。</span></div>
+    <div class="pair">
+      <article class="card"><div class="card-head"><h2><span class="step">1</span>複製審查 Prompt</h2><code class="app-id"></code></div>
+        <div class="pad"><p class="sub">複製完整內容，貼到已設定的 ChatGPT 專案或 Codex，取得 JSON 報告。</p>
+          <label class="feedback-option"><input type="checkbox" id="includeLocal"><span>附上本機判斷供比較</span></label>
+          <p class="sub" id="promptMode" aria-live="polite"></p>
+          <textarea class="code" id="prompt" readonly aria-label="完整審查 Prompt" spellcheck="false"></textarea>
+          <div class="actions"><button class="btn primary" id="copyPrompt"><i data-i="copy"></i>複製 Prompt</button><button class="btn" id="savePrompt"><i data-i="download"></i>下載文字</button></div>
+        </div>
+      </article>
+      <article class="card"><div class="card-head"><h2><span class="step">2</span>貼回 Agent 結果</h2><button class="link" id="clearAI">清除內容</button></div>
+        <div class="pad"><p class="sub">請貼上 v2.0 JSON。示例由 Codex 事先編寫，限原始案例。案例 04 刻意演練初審漏列 R07。</p>
+          <textarea class="code" id="paste" aria-label="Agent 回傳 JSON" placeholder="在此貼上完整 JSON 物件，包含初步審查、Reflection 修正摘要及補件通知等欄位。" spellcheck="false" aria-describedby="pasteError"></textarea>
+          <div class="actions"><button class="btn primary" id="applyAI"><i data-i="file"></i>比對三方結果</button><button class="btn" id="example"><i data-i="book"></i>載入預存示例</button></div>
+          <p role="alert" class="error" id="pasteError"></p>
+        </div>
+      </article>
+    </div>
+    <details class="card method"><summary>如何判讀三方差異與 Reflection？</summary><div class="pad"><p>以規則編號比對本機、AI 初審和覆核後的問題。列為共同問題仍可能誤判或只涵蓋部分細節。需要人工回查原始欄位、引用與修正依據。</p><div id="methodLinks"></div></div></details>
+    <article id="aiOutput" class="card" tabindex="-1" hidden></article>
+    <div class="actions end"><button class="btn" data-go="sim">存取模擬 <i data-i="clock"></i></button><button class="btn primary" data-go="report">查看審查報告<i data-i="arrow"></i></button></div>
+  </section>
+  <section id="sim" class="screen" aria-labelledby="simTitle" hidden>
+    <div class="page-title"><div><h1 id="simTitle">存取模擬與稽核</h1><p>這張假設許可單獨立於申請表。只比對教學條件，不會建立帳號或授予資料權限。</p></div><button class="btn" id="restoreSim"><i data-i="reset"></i>還原模擬條件</button></div>
+    <div class="note"><i data-i="clock"></i><span>有效區間為 <b>開始時間 ≤ 存取時間 &lt; 結束時間</b>。採台灣時間 UTC+8，精確到分鐘。來源請填範例 IP，例如 192.0.2.10 或 192.0.2.20。</span></div>
+    <div class="pair" id="simFields">
+      <article class="card"><div class="card-head"><h2><i data-i="shield"></i>模擬核准條件</h2><small>假設已由人工核定</small></div>
+        <div class="fields two">
+          <label>授權開始時間<input id="s-start" type="datetime-local"></label>
+          <label>授權結束時間<input id="s-end" type="datetime-local"></label>
+          <label>指定帳號<input id="s-allowedUser" maxlength="40" autocomplete="off"></label>
+          <label>指定來源 IP<input id="s-allowedIP" maxlength="15" inputmode="decimal" autocomplete="off"></label>
+          <label class="full">允許操作<select id="s-allowedAction"></select></label>
+          <div class="full period"><i data-i="info"></i>帳號區分大小寫，來源與操作須完全相符。</div>
+        </div>
+      </article>
+      <article class="card"><div class="card-head"><h2><i data-i="clock"></i>模擬存取請求</h2></div>
+        <div class="fields two">
+          <label class="full">實際存取時間<input id="s-when" type="datetime-local"></label>
+          <div class="quick full"><button data-time="early">開始前 1 分</button><button data-time="start">剛好開始</button><button data-time="later">開始後 1 分</button><button data-time="before">截止前 1 分</button><button data-time="equal">剛好截止</button><button data-time="after">截止後 1 分</button></div>
+          <label>存取帳號<input id="s-user" maxlength="40" autocomplete="off"></label>
+          <label>來源 IP<input id="s-ip" maxlength="15" inputmode="decimal" autocomplete="off"></label>
+          <label>操作類型<select id="s-action"></select></label>
+          <button class="btn primary self-end" id="runSim"><i data-i="play"></i>執行模擬</button>
+        </div>
+      </article>
+    </div>
+    <div id="simResult" role="status"></div>
+    <article class="card" id="auditPanel"><div class="card-head"><h2><i data-i="history"></i>稽核紀錄 <small id="logCount"></small></h2><div class="actions"><button class="btn" id="saveCSV"><i data-i="download"></i>匯出 CSV</button><button class="btn" id="saveJSON"><i data-i="download"></i>匯出 JSON</button><button class="link" id="clearLog">清除紀錄</button></div></div>
+      <div id="logs"></div><p class="footnote">每次執行保留當次條件。CSV 方便檢視，JSON 保留原值。重設申請、載入案例或重新整理會清除紀錄，請先匯出需要的報告。</p>
+    </article>
+    <div class="actions end"><button class="btn primary" data-go="report">查看審查報告<i data-i="arrow"></i></button></div>
+  </section>
+  <section id="report" class="screen" aria-labelledby="reportTitle" hidden>
+    <div class="page-title"><div><h1 id="reportTitle">審查報告</h1><p>依本次申請、已載入的 Agent 結果及獨立模擬紀錄彙整。</p></div>
+      <div class="actions"><button class="btn" id="copyReport"><i data-i="copy"></i>複製報告</button><button class="btn" id="print"><i data-i="print"></i>列印</button><button class="btn primary" id="saveReport"><i data-i="download"></i>下載文字報告</button></div></div>
+    <article class="card print-sheet" id="sheet"></article>
+    <div class="actions end"><button class="btn" data-go="review"><i data-i="back"></i>返回申請</button></div>
+  </section>
+</main>
+<footer class="wrap"><span>MedGuard AI <b>v3.0</b>　智慧醫療資料存取申請與審查助手</span><span>僅供資訊安全教育使用，無實際授權效力</span></footer>
+<dialog id="manual" aria-labelledby="manualTitle"><div class="card-head"><h2 id="manualTitle"><i data-i="book"></i>使用指南</h2><button class="icon-button" id="closeManual" aria-label="關閉使用指南"><i data-i="close"></i></button></div>
+  <div class="pad guide-body">
+    <h3>一分鐘體驗</h3><ol>
+    <li>從「申請審查」選案例 01，展開規則查看原因。按「保留原始申請」，改成個別帳號，開啟「補件比較」查看 R02。</li>
+    <li>重新載入案例，進入「AI 協作」。可先載入預存示例。要重新審查，請將 Prompt 貼到 ChatGPT 或 Codex，再貼回 JSON。設定步驟見 README.md。</li>
+    <li>選案例 03，再進入「存取模擬」。分別選截止前 1 分與剛好截止，每次按「執行模擬」。</li>
+    <li>前往「審查報告」匯出。模擬紀錄與表單只留在本頁，換案例或重新整理前請先保存。</li></ol>
+    <h3>如何解讀風險</h3><p>任一高風險就建議暫緩。其餘缺件退回補件。超過 72 小時且附理由者仍屬中風險，交由人工審查。沒有風險項目也不代表獲准。</p>
+    <h3>資料與來源</h3><p>這是虛構的星澄模擬醫院。網頁只用 JavaScript 依八條院規檢查。AI 文字需要在外部工具產生，再由你手動貼回。請勿提供真實個人或醫療資料。</p><p>知識庫在 knowledge 資料夾。14 篇研究、5 項 NIST 來源與查證範圍收錄於 references 資料夾。展開規則可查研究適用範圍。點選外部連結才會開啟出版或索引頁面。逐筆審查見 references/academic-audit.md。</p>
+    <p class="credit">MedGuard AI　｜　TAICA 期末專案　·　公開教學展示</p>
+  </div>
+</dialog>
+<dialog id="reference" aria-labelledby="refTitle"><div class="card-head"><h2 id="refTitle">審查依據</h2><button class="icon-button" id="closeRef" aria-label="關閉審查依據"><i data-i="close"></i></button></div><div id="refContent" class="pad"></div></dialog>
+<dialog id="fallback" aria-labelledby="fallbackTitle"><div class="pad"><h2 id="fallbackTitle">瀏覽器未允許自動複製</h2><p>請手動複製下方已選取文字，或使用下載按鈕。</p><textarea id="selection" class="code" readonly aria-label="手動複製文字"></textarea><button class="btn" id="closeFallback">關閉</button></div></dialog>
+<div role="status" id="toast" hidden></div>
+</body></html>

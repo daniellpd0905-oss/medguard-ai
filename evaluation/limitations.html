@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>研究限制與可說明的範圍｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="研究限制與可說明的範圍">研究限制與可說明的範圍</h1>
+<p>這次評估回答「三種審查方式在這十份合成申請上，與事前標記有多一致」。結果只能說明本輪模擬觀察。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>限制</th>
+<th>對解讀的影響</th>
+<th>建議的後續工作</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>案例少且為刻意設計</td>
+<td>10 案中有 7 案高、2 案中、1 案低。單一 T10 即含 7/15 項標記。單一漏判可使召回率改變約 6.67 個百分點。</td>
+<td>擴增各風險等級、例外、混淆用語與陰性對照，保留未參與設計的測試集。</td>
+</tr>
+<tr class="even">
+<td>使用虛構申請</td>
+<td>未處理真實病歷或帳號，無從估計現場缺漏率、外洩率與再識別率。</td>
+<td>繼續以不同機構情境的合成申請檢查邊界。</td>
+</tr>
+<tr class="odd">
+<td>政策屬於模擬醫院</td>
+<td>72 小時、來源選單、權限與分級反映星澄模擬醫院的教學設定，各院流程可能不同。</td>
+<td>由使用單位重新確認用途、規範、責任與例外。</td>
+</tr>
+<tr class="even">
+<td>生成結果可能變動</td>
+<td>每案各階段只生成一次，沒有跨時間、版本或隨機性的重測資料。B 和 C 共享同一初稿，不能當成兩名獨立評審。</td>
+<td>固定版本記錄及操作參數，安排多輪新對話，報告同案變異及配對不一致。</td>
+</tr>
+<tr class="odd">
+<td>Reflection 不保證改善</td>
+<td>B 在這批題目上沒有錯項可供修正。C 維持原判，既無法估計修正成功率，也無法排除日後改錯。</td>
+<td>另建可自然引發初審錯誤的案例，分別調查修正與退步。展示用的故意錯答不納入效能估計。</td>
+</tr>
+<tr class="even">
+<td>參照答案缺乏專家共識</td>
+<td>由設計端按同一份政策編寫標記。設計、題目及評分者共享政策，且僅一個規則位置專測語意。可能高估與實務需求的一致性。</td>
+<td>至少兩位醫療資訊安全專家獨立判讀，保留歧見，由第三人裁決並於模型測試前鎖定。</td>
+</tr>
+<tr class="odd">
+<td>未導入醫療機構</td>
+<td>未觀察臨床流程、真實系統、授權回收、成本、處理速度、人員採納率或實際防護效果。</td>
+<td>真實部署前另做適用程序、治理與安全評估，仍由人工負責。</td>
+</tr>
+<tr class="even">
+<td>測試隔離有界限</td>
+<td>以不帶上層對話的獨立受測工作和單題檔案限制資訊。共享底層工作區，未採作業系統權限隔離或第三方監場。摘要不等於第三方存證。</td>
+<td>後續用分離唯讀工作區、無答案的發題資料夾及獨立評分環境。</td>
+</tr>
+<tr class="odd">
+<td>指標範圍有限</td>
+<td>80 個位置來自同一批 10 案，彼此相關。未列入風險可能為符合、待確認或不適用。配對通過無法自動保證文字正確。</td>
+<td>分列子項、理由、待確認狀態與證據適用性。統計推論以案例為單位處理配對與群聚。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="對外報告用語">對外報告用語</h2>
+<p>可說明本輪十案的命中數、漏列位置及兩階段有無改變。不能據此承諾模型準確率、實際資安成效或正式合規。所有案件均為教學模擬，未送交真實醫院、未連接醫療系統、未核准或授予任何權限。</p>
+</main></body></html>

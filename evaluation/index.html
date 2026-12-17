@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; font-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>MedGuard AI v3.0｜審查一致性測試</title>
+<link rel="icon" href="../assets/logo.svg"><link rel="stylesheet" href="study.css">
+<script defer src="../assets/data.js"></script><script defer src="../assets/engine.js"></script>
+<script defer src="data.js"></script><script defer src="downloads.js"></script><script defer src="study.js"></script>
+</head><body>
+<header><div class="bound top"><div class="brand"><img src="../assets/logo.svg" alt="" width="32" height="35">MedGuard <b>AI</b><span>v3.0</span></div><nav><a href="../index.html">回到申請審查</a><a href="results.csv" id="csv" download>匯出 CSV ↓</a></nav></div></header>
+<main class="bound">
+<div class="headline"><div><p class="eyebrow">星澄模擬醫院　／　教學評估　·　2026.12.16</p><h1>三種審查方式，結果一致嗎？</h1>
+<p>10 份虛構申請，依 v2.0 院規對照事前標記。B 與 C 顯示本輪保存的模型輸出。</p></div>
+<button id="rerun" type="button">重新執行 A 組</button></div>
+<div id="replay" role="status"></div>
+<noscript>請在解壓縮後，以啟用 JavaScript 的瀏覽器開啟。</noscript>
+<div class="findings"><div class="call"><span>三組最終建議相同</span><strong id="same"></strong><small>按申請逐案比較</small></div>
+<div class="call"><span>三組問題清單相同</span><strong id="itemSame"></strong><small>差異出現在 T10 的 R01</small></div>
+<div class="call"><span>Reflection 改變判斷</span><strong id="changed"></strong><small>比較初審與覆核的風險規則</small></div></div>
+<section class="panel"><div class="title"><h2>哪些風險被找到了？</h2><details class="math"><summary>指標怎麼算</summary><p>每組 10 案 × 8 規則，共 80 個位置，15 項事前標記為問題。<br>Precision = TP ÷ (TP + FP)，看報出的問題有幾項正確。<br>Recall = TP ÷ (TP + FN)，看應找的問題找到了多少。<br>F1 = 2TP ÷ (2TP + FP + FN)，綜合兩者。分母為零記 NA。<br>A 的 F1 = 28 ÷ 29。B 和 C 的 F1 均為 30 ÷ 30。</p></details></div>
+<p class="scrollhelp">表格可左右滑動，查看完整指標。</p><div class="scroll"><table class="metrics"><thead><tr><th>方法</th><th>命中 TP</th><th>多列 FP</th><th>漏列 FN</th><th>Precision</th><th>Recall</th><th>F1-score</th></tr></thead><tbody id="scores"></tbody></table></div>
+<p class="tip">B 在這輪沒有錯項可供修正。覆核後分數相同，仍需更多案例及多次測試，才能評估穩定性。</p></section>
+<div class="explore"><h2>逐案查核</h2><span>選擇案例查看原值、差異和生成原文</span></div>
+<div class="grid">
+<aside class="panel" aria-label="測試案例"><div id="choices"></div><label for="mobile" class="mobile">切換測試案例</label><select class="mobile" id="mobile"></select></aside>
+<section class="panel detail" aria-live="polite">
+<div class="topline"><h2 id="name"></h2><span id="mg"></span></div>
+<p id="note"></p><div class="switch" aria-label="查核項目"><button data-view="table">三組比較</button><button data-view="request">申請原值</button><button data-view="first">B 初稿</button><button data-view="final">C 覆核</button><button data-view="refs">引用</button></div>
+<p class="scrollhelp" id="hint">左右滑動查看三組欄位。</p><div id="details"></div>
+<div class="files"><a id="a-file" download>原始 A ↓</a><a id="b-file" download>原始 B ↓</a><a id="c-file" download>原始 C ↓</a><a id="paired" download>v2.0 回貼檔 ↓</a></div>
+</section></div>
+<section class="end"><h2>讀取這次測試時要注意什麼？</h2><p>每案只測一次，兩階段為配對資料。事前標記尚無專家共識。所有案例都是合成申請，未在醫療機構導入，不能推論臨床成效或作為授權依據。</p>
+<div class="files"><a href="evaluation-report.html">完整報告</a><a href="comparison.html">逐案對照</a><a href="citation-audit.html">引用查核</a><a href="limitations.html">研究限制</a><a href="replay.html">重播與下載</a></div></section>
+</main></body></html>

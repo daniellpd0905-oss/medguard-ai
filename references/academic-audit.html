@@ -1,0 +1,361 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MedGuard AI v1.2 學術與資訊安全審查｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="medguard-ai-v12-學術與資訊安全審查">MedGuard AI v1.2 學術與資訊安全審查</h1>
+<p><strong>審查日</strong>　2026 年 12 月 16 日（臺灣）　｜　<strong>原始版本</strong>　MedGuard-AI-v1.zip　｜　<strong>適用範圍</strong>　虛構研究申請及審查輔助教學</p>
+<blockquote>
+<p>本文保留 v1.2 的歷史比較與測試數字。包內相對連結通往 v2.0 的現行檔案。原始測試表請查保留的 MedGuard-AI-v1.2.zip。最新規則與實測見第二階段修改紀錄（見原專案）及測試說明（見原專案）。</p>
+</blockquote>
+<h2 id="審查結論">審查結論</h2>
+<p>19 筆主來源均可定位。<strong>4 篇研究的引用方式需要修正</strong>，涉及把輸出洩漏推及服務環境、把申請缺件問卷配給提示注入、以資料流設計說明特定 IP 限制，以及把權限使用觀察寫成回收機制。修正後保留原作能支持的部分。沒有發現需要剔除整篇的虛構來源，也沒有依據把專案稱為臨床驗證或實際授權系統。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>主來源</th>
+<th style="text-align: right;">實查</th>
+<th style="text-align: right;">書目身分確認</th>
+<th style="text-align: right;">原引用可保留</th>
+<th style="text-align: right;">引用或敘述需修正</th>
+<th style="text-align: right;">無法確認</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>學術研究 P01–P14</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>NIST 來源 S01–S05</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>合計</td>
+<td style="text-align: right;"><strong>19</strong></td>
+<td style="text-align: right;"><strong>19</strong></td>
+<td style="text-align: right;"><strong>15</strong></td>
+<td style="text-align: right;"><strong>4</strong></td>
+<td style="text-align: right;"><strong>0</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>「身分確認」是獨立欄，指能以原始書目、正式會議紀錄或機構頁面定位同一作品。「可保留」「需修正」「無法確認」互斥，合計 19。4 筆是 P05、P08、P12、P14 的專案引述或適用性問題。單純增補限制、來源格式、卷年或編者，以及對原論文方法的疑慮，不列作原版誤引。採較保守的新配對規則也不代表原文有錯。</p>
+<ul>
+<li><strong>閱覽深度</strong>　11 篇查正式全文相關段落，P14 查機構作者稿及正式摘要，P01、P07 僅查完整摘要。摘要足以核對有限主張，無法確認付費全文內其他分析。S01–S05 均查官方文本。</li>
+<li><strong>更正及撤稿</strong>　P04 的利益關係更正已在原版列出，不算新增錯誤。查得的紀錄中未見 14 篇主研究遭撤稿。P13 的交叉連結包含另一項試驗，該試驗的兩則更正不屬於 P13。沒有把未見公告解讀為不存在爭議。</li>
+<li><strong>判讀限制</strong>　這是同一工作環境重新查原始紀錄的單次審查，沒有第二位真人審稿或論文原始資料重分析。控制措施、介面與提示詞沒有經醫院驗收或合規認證。</li>
+</ul>
+<h2 id="方法與範圍">方法與範圍</h2>
+<p>先將最新可取得的原包 45 個檔案與工作目錄逐檔比對，保留原包。在新目錄核查 AGENTS.md、專案指令、五份知識庫、文獻與查核資料、三份提示詞、規則引擎、畫面、案例、示例、測試和建置來源。原包 SHA-256 為 <code>0c872cd4bef44e2bb4777de3bb018daf91512e60b70b27550faf12d03cdc549b</code>。</p>
+<p>以原引用作為檢索線索，重新查 Crossref、PubMed、PMC、OpenAlex、出版社、會議正式書目和 NIST 文件。核對形式包括題名與副標、作者順序與縮寫、卷期與日期、章節或文章定位、DOI／PMID、版本關係、更正撤稿以及研究問題、分母、方法與結果。完整通路、原文定位及限制分列於<a href="verification.html">逐筆核對</a>、<a href="id-checks.json">新取得的資料庫欄位</a>和<a href="search-log.html">檢索紀錄</a>。</p>
+<p>分母只計原有主來源。P04 更正、預印本、用來辨別 P13 的另一項試驗、操作手冊、原先排除的候選和同一控制目錄的電子格式均不重複計入。</p>
+<h2 id="完整對照表">完整對照表</h2>
+<p>下表用原編號、作者與年作簡引。<a href="audit-comparison.csv">六欄完整書目對照 CSV</a> 同時保留 v1 完整原引及 v1.2 校訂後書目，可直接篩選。分類只針對表中可支持的命題，其他用途逐項見<a href="evidence-matrix.html">證據矩陣</a>。例如 P05 直接支持觀察輸出洩漏的必要性，對判定服務商留存行為則不適用。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>原始引用</th>
+<th>查證結果</th>
+<th>發現的問題</th>
+<th>修正方式</th>
+<th>影響的系統功能</th>
+<th>修正後來源</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P01 Cobrado 等，2024</td>
+<td>可保留 · 背景理論。完整摘要列 20 篇與四類機制。</td>
+<td>無。ABAC 常見不等於更有效。</td>
+<td>保留分類，從可直接引用的操作分級移至背景。</td>
+<td>R02、R03、R08</td>
+<td><a href="https://doi.org/10.1016/j.imu.2024.101552">完整摘要</a>、<a href="https://api.openalex.org/works/https://doi.org/10.1016/j.imu.2024.101552">完整摘要</a></td>
+</tr>
+<tr class="even">
+<td>P02 Hassidim 等，2017</td>
+<td>可保留 · 直接支持。自陳取得他人憑證 220/299。</td>
+<td>無。舊版沒有當成外洩率。</td>
+<td>保留共用現象，建議另問帳號申請阻礙。</td>
+<td>R02</td>
+<td><a href="https://doi.org/10.4258/hir.2017.23.3.176">Results 與 Discussion</a></td>
+</tr>
+<tr class="odd">
+<td>P03 Jiang 等，2022</td>
+<td>可保留 · 僅供參考。再犯 4/219 與 90/225，介入含警示信。</td>
+<td>原版已限縮。原文另有分組及統計敘述疑點。</td>
+<td>保留描述性結果，日誌原則直接查 S01。</td>
+<td>R08、稽核示例</td>
+<td><a href="https://doi.org/10.1001/jamanetworkopen.2022.7247">Methods、圖 2</a></td>
+</tr>
+<tr class="even">
+<td>P04 El Emam 等，2011</td>
+<td>可保留 · 直接支持。14 次嘗試中只有兩次採既有標準，僅一次是健康資料。</td>
+<td>無。舊版已附 2015 利益揭露更正。</td>
+<td>保留更正與證據異質性，不推定通用風險。</td>
+<td>R07</td>
+<td><a href="https://doi.org/10.1371/journal.pone.0028071">Methods and Findings</a>、<a href="https://doi.org/10.1371/journal.pone.0126772">另見更正</a></td>
+</tr>
+<tr class="odd">
+<td>P05 Chim 等，2026</td>
+<td>需修正 · 直接支持。六個模型曾在模擬輸出中洩露第三人資訊。</td>
+<td>舊矩陣在 Agent 資料邊界列 P05，且容許以它配對未確認服務或去識別聲明。研究未測這些主張。</td>
+<td>只保留生成輸出覆核。服務風險與提示注入分查 S04 兩節。</td>
+<td>R01、R06、R07、示例 01／04</td>
+<td><a href="https://doi.org/10.3389/fdgth.2026.1761624">§2–3、Limitations</a></td>
+</tr>
+<tr class="even">
+<td>P06 Kamoi 等，2024</td>
+<td>可保留 · 直接支持。回顧指出弱初始提示及不對等回饋的問題。</td>
+<td>無。可再標明針對 P09 的具體批評。</td>
+<td>補表 9、10 定位。區分已見與未見本機答案。</td>
+<td>Reflection、研究設計</td>
+<td><a href="https://doi.org/10.1162/tacl_a_00713">第 1423 頁、表 9–10</a></td>
+</tr>
+<tr class="odd">
+<td>P07 Jayabalan 與 O’Daniel，2016</td>
+<td>可保留 · 背景理論。摘要列時間與空間情境。</td>
+<td>無。不能由摘要推出 72 小時或 IP 清單。</td>
+<td>只用時間情境作背景，來源判讀另引 S02。</td>
+<td>R04、R05</td>
+<td><a href="https://doi.org/10.1007/s10916-016-0589-z">Springer 摘要</a></td>
+</tr>
+<tr class="even">
+<td>P08 Lawson 等，2024</td>
+<td>需修正 · 直接支持。35 人中 25 人勾選缺件會延誤。</td>
+<td>R01 可把缺件問卷與提示注入的 S04 任意配成一組，無從區分主張。</td>
+<td>缺件用 R01/P08/S01，指示干擾用 R01/NA/S04。</td>
+<td>R01、補件通知、回貼</td>
+<td><a href="https://doi.org/10.1089/bio.2022.0205">表 5</a></td>
+</tr>
+<tr class="odd">
+<td>P09 Madaan 等，2023</td>
+<td>可保留 · 直接支持。修訂程序有先例。表 1 並非每個數值均提升。</td>
+<td>無。原版沒把平均增益移植到本案。</td>
+<td>補上 P06 的基準爭議，不承諾提升。</td>
+<td>初稿與修訂摘要</td>
+<td><a href="https://doi.org/10.52202/075280-2019">表 1–2</a></td>
+</tr>
+<tr class="even">
+<td>P10 Huang 等，2024</td>
+<td>可保留 · 直接支持。有無外部正誤資訊的比較不同，部分自行修訂降分。</td>
+<td>無。會議與 arXiv 年份已分開。</td>
+<td>保留兩方分歧。ICLR 官方書目未列 DOI。</td>
+<td>Reflection、人工覆核</td>
+<td><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html">表 2–3</a></td>
+</tr>
+<tr class="odd">
+<td>P11 Noll 等，2026</td>
+<td>可保留 · 直接支持。表 2 與表後文字證實合成信函的漏辨。</td>
+<td>卷頁正確。PubMed 與出版社著錄層級不同。</td>
+<td>補 MIE 2026 論文集、編者與章節，限德文合成信函。</td>
+<td>R07、文字抽查</td>
+<td><a href="https://doi.org/10.3233/shti260291">章節表 2</a>、<a href="https://doi.org/10.3233/SHTI336">整卷</a></td>
+</tr>
+<tr class="even">
+<td>P12 Oke，2026</td>
+<td>需修正 · 背景理論。提出用途、決策與到期條件的關聯架構。</td>
+<td>舊例 01 以 R05/P12/S02 配對來源限制。目的地與網路連入來源混用。</td>
+<td>移出 R05。時間、資料流及事件快照僅保留概念背景。</td>
+<td>R04–R06、R08、示例 01–03</td>
+<td><a href="https://doi.org/10.3389/fdgth.2026.1953969">§2.4、架構限制</a></td>
+</tr>
+<tr class="odd">
+<td>P13 Goh 等，2024</td>
+<td>可保留 · 僅供參考。診斷推理試驗的主要組間差異未達顯著。</td>
+<td>無混用數據。PubMed 的一筆 UpdateOf 指向不同試驗。</td>
+<td>以註冊號區分診斷及處置，僅保留評量設計參考。</td>
+<td>研究計畫、人工筆記</td>
+<td><a href="https://doi.org/10.1001/jamanetworkopen.2024.40969">Results、試驗註冊</a>、<a href="https://pubmed.ncbi.nlm.nih.gov/39148822/">需區分的預印本</a></td>
+</tr>
+<tr class="even">
+<td>P14 Parrend 等，2018 卷年</td>
+<td>需修正 · 直接支持。按需授權與未用權限監測可查。</td>
+<td>舊 evidence.json 寫「閒置權限收回機制」。作者稿描述的矩陣供觀察，回收強度未獲充分證實。</td>
+<td>改為監測及檢討未用權限，移除推定回收的措辭。</td>
+<td>R03、網頁依據及 Prompt</td>
+<td><a href="https://doi.org/10.1007/s10916-017-0844-y">Springer 摘要、作者稿 §7.4</a>、<a href="https://publis.icube.unistra.fr/docs/12646/MedicalSystems_2017.pdf">機構稿</a></td>
+</tr>
+<tr class="odd">
+<td>S01 Joint Task Force，2020</td>
+<td>可保留 · 直接支持。控制目錄與指定編號相符。</td>
+<td>無。原有版本註記可再精確。</td>
+<td>重查 5.2.0，補 AC-2(e)、(2)、(9) 的適用對象。</td>
+<td>R01–R04、R07、R08</td>
+<td><a href="https://doi.org/10.6028/nist.sp.800-53r5">SP 800-53 Rev. 5</a>、<a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">版次</a></td>
+</tr>
+<tr class="even">
+<td>S02 Rose 等，2020</td>
+<td>可保留 · 直接支持。位置、工作階段、動態條件可查。</td>
+<td>無。沒有規定特定 IP、VPN 或時數。</td>
+<td>保留多條件判斷，R05 不再強配研究。</td>
+<td>R04、R05、存取模擬</td>
+<td><a href="https://doi.org/10.6028/nist.sp.800-207">SP 800-207 §2.1</a></td>
+</tr>
+<tr class="odd">
+<td>S03 Tabassi，2023</td>
+<td>可保留 · 背景理論。AI RMF 1.0 的隱私與治理章節吻合。</td>
+<td>無。後續草案不取代本版。</td>
+<td>再定位 MAP 3.5 人工監督程序。</td>
+<td>R06、人工覆核</td>
+<td><a href="https://doi.org/10.6028/nist.ai.100-1">AI 100-1</a></td>
+</tr>
+<tr class="even">
+<td>S04 Autio 等，2024</td>
+<td>可保留 · 直接支持。資料隱私、資訊安全及提示注入均有原文。</td>
+<td>無。Crossref 與 NIST 署名層級不同。</td>
+<td>保留 NIST 推薦作者。標明 §2.4 與 §2.9 用途。</td>
+<td>R01、R06、R07</td>
+<td><a href="https://doi.org/10.6028/nist.ai.600-1">AI 600-1</a></td>
+</tr>
+<tr class="odd">
+<td>S05 NIST，無日期</td>
+<td>可保留 · 直接支持。動態詞條定義與最小權限表述相符。</td>
+<td>無。只供定義。</td>
+<td>更新查閱日期，動作分級仍由院規決定。</td>
+<td>R03</td>
+<td><a href="https://csrc.nist.gov/glossary/term/least_privilege">CSRC 詞條</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="六項過度解讀檢查">六項過度解讀檢查</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>檢查問題</th>
+<th>原版審查所見</th>
+<th>v1.2 的處置</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>是否把一般資安原則當成醫院強制要求</td>
+<td>原版已將 NIST 與星澄院規分列。沒有發現以法律名義強制 72 小時</td>
+<td>增補 AC-2(9) 可自訂共用條件，AC-2(2) 限暫時及緊急帳號。一般研究個別帳號與時數仍屬模擬政策</td>
+</tr>
+<tr class="even">
+<td>是否由局部實驗外推所有醫療環境</td>
+<td>原版已有方法限制，惟配對範圍過大</td>
+<td>P03 不支持日誌本身的成效。P05 限輸出，P11 限合成德文，P13 不作權限控制效益依據</td>
+</tr>
+<tr class="odd">
+<td>是否高估模型自我修正</td>
+<td>原版曾提醒可能受提示影響，但預設把本機答案與原申請同時交給模型，不能證明獨立判讀</td>
+<td>預設省略本機答案，勾選才提供。自檢標示是否已見結果。P06 對照 P09 的弱初稿問題，P10 提醒可能改錯。兩種模式都不是獨立盲測</td>
+</tr>
+<tr class="even">
+<td>是否把去識別化當作零風險</td>
+<td>未見此種明文保證。原版可以在「仍含可識別資訊」與「已去識別」並列時顯示 R07 符合</td>
+<td>精確字詞衝突觸發 R01，R07 待確認。其餘交語意與人工覆核。聲明不等於已驗證資料</td>
+</tr>
+<tr class="odd">
+<td>是否高估固定 IP 或短效授權</td>
+<td>原版已有多條件核對。P12 不能驗證 R05 的 IP 或 VPN 選項</td>
+<td>保留帳號、來源、操作及時間共同比對。開始含、結束不含，72 小時及 IP 清單由本院自訂。無憑證或真實網路偵測</td>
+</tr>
+<tr class="even">
+<td>是否把測試案例當成臨床實證</td>
+<td>原版已說明功能測試的性質，沒有發現誤稱</td>
+<td>測試只報程式行為。五個示例不進入未來獨立評估集，不推算臨床準確率或事故下降幅度</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="有爭議或容易混淆的原文">有爭議或容易混淆的原文</h2>
+<ol type="1">
+<li><strong>P03 的方法段</strong>。文章標題沿用非隨機研究，內文另稱隨機挑選收信者，並出現與未授權存取無關的醫療費用檢定文字。保留描述性人數，不將原文的比例效果視為日誌或本系統成效。此處記錄的是原文判讀疑點，未發現把它定性為撤稿的依據。</li>
+<li><strong>P09 與 P06 的評量分歧</strong>。P09 表 1 的各任務改善不一，P06 第 1423 頁及表 9、10 質疑部分初始提示的公平性。僅保留起草、回饋、再修訂的流程先例。P10 表 3 的特定模型與題庫可能退步。三篇均未測試本院的七項清單。</li>
+<li><strong>P13 的版本鏈</strong>。正式診斷推理試驗為 NCT06157944。PubMed 所連的 PMID 39148822 是另一項 NCT06208423 處置推理研究，已比照研究目的與註冊號分開。原版沒有把數字混算，這次補足區辨依據。</li>
+<li><strong>P11 與 P14 的書目層級</strong>。前者有連續出版品卷頁及 MIE 會議章節兩種定位。後者的 2017 發表日與 2018 卷年並存。均保留原識別碼，各只算一篇。</li>
+</ol>
+<h2 id="文件程式與可重現查驗">文件、程式與可重現查驗</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>檢查面向</th>
+<th>修正後的一致行為</th>
+<th>可核對位置</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Agent 及專案指令</td>
+<td>沒有對應研究時可只列院規，不能自創 P／S。保留矛盾及人工裁量</td>
+<td>AGENTS.md（見原專案）、PROJECT_INSTRUCTIONS.md（見原專案）、回傳格式（見原專案）</td>
+</tr>
+<tr class="even">
+<td>知識庫與規則</td>
+<td>缺漏集中 R01。已知高風險優先。R07 已知未處理時至少中，關鍵欄缺漏另補件。人數與原表單一致，限 1 至 9 位正整數</td>
+<td><a href="../knowledge/review-policy.html">政策</a>、<a href="../assets/engine.js">引擎</a></td>
+</tr>
+<tr class="odd">
+<td>命題與來源</td>
+<td>研究閱讀範圍、分級原則與允許回貼的完整組合分開。NA 表示該層未引用</td>
+<td><a href="evidence.json">資料源</a>、<a href="evidence-matrix.html">矩陣</a>、產生器（見原專案）</td>
+</tr>
+<tr class="even">
+<td>介面、提示與匯出</td>
+<td>顯示適用範圍，核對組合及解釋欄所列代號，對可能不適用的已知情境要求人工確認</td>
+<td><a href="../assets/app.js">前端</a>、Reflection（見原專案）、範例（見原專案）</td>
+</tr>
+<tr class="odd">
+<td>維護與測試</td>
+<td>離線資料與單檔知識合輯由同一批來源重建。保留 5 案原本的分級與建議</td>
+<td>建置器（見原專案）、測試明細（見原專案）</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="原版與修正版的實際差異">原版與修正版的實際差異</h3>
+<p>用 Node.js 分別載入兩版引擎，對同一示例替換一筆證據組合及同名解釋欄，直接呼叫 parseReport。以下「接受」只表示格式檢查放行。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>輸入</th>
+<th>v1</th>
+<th>v1.2</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R01/P08/S04</td>
+<td>接受</td>
+<td>拒絕</td>
+<td>申請問卷與提示注入分開</td>
+</tr>
+<tr class="even">
+<td>R05/P12/S02</td>
+<td>接受</td>
+<td>拒絕</td>
+<td>FHIR 架構未檢驗來源選項</td>
+</tr>
+<tr class="odd">
+<td>R06/P05/S04</td>
+<td>接受</td>
+<td>拒絕</td>
+<td>模型輸出與服務審查分開</td>
+</tr>
+<tr class="even">
+<td>R07/P05/S01</td>
+<td>接受</td>
+<td>拒絕</td>
+<td>輸出內容與去識別成效分開</td>
+</tr>
+<tr class="odd">
+<td>R03/P14/S05</td>
+<td>接受</td>
+<td>接受</td>
+<td>按需授權的機制及最小權限定義相符</td>
+</tr>
+<tr class="even">
+<td>案例 04 保留原目的，將環境改為院內受控，去識別改為「是」</td>
+<td>低，R07 符合</td>
+<td>中，R01 退補、R07 待確認</td>
+<td>目的仍寫「仍含可識別資訊」。若外部環境仍未確認，另保留 R06 高風險</td>
+</tr>
+</tbody>
+</table></div>
+<p>8 項文件一致性測試（見原專案）、87 項規則與資料測試（見原專案）及75 項瀏覽器測試（見原專案）均通過。檢查包含截止瞬間、錯配、缺漏、衝突、模式切換、匯出及離線網路觀察。測項有重疊。回貼檢查只能辨識部分格式與代號錯誤，無法讀懂每句引用。建議下一階段以全新合成案例、相同初稿和獨立人工標註，比較無回饋與有規則回饋的修訂，詳見研究計畫（見原專案）。</p>
+</main></body></html>

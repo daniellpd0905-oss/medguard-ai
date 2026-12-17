@@ -1,0 +1,231 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MedGuard AI v3.0｜審查結果一致性與可靠性測試｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="medguard-ai-v30審查結果一致性與可靠性測試">MedGuard AI v3.0｜審查結果一致性與可靠性測試</h1>
+<p>星澄模擬醫院　｜　2026 年 12 月 16 日　｜　10 件合成申請　｜　政策與 JSON 回貼規格 v2.0</p>
+<p><strong>三組在 10 案的整體風險等級與審查建議都一致，但 T10 的風險清單不同。</strong> 固定規則少列一項用途矛盾。生成式 AI 初審已列出該項，Reflection 維持初審。這輪沒有觀察到覆核帶來的額外命中，也無法評估模型跨次重測的穩定性。</p>
+<p>兩頁摘要（見原專案）　·　<a href="index.html">離線互動結果</a>　·　<a href="comparison.html">逐案比較</a>　·　<a href="citation-audit.html">引用查核</a>　·　<a href="limitations.html">研究限制</a>　·　<a href="replay.html">操作與重算</a></p>
+<h2 id="1-問題與實驗程序">1. 問題與實驗程序</h2>
+<p>研究問題為三種處理方式能否辨認相同風險、是否做出一致建議，以及覆核有沒有修正初稿錯誤。本輪檢查的是對模擬政策的一致性。</p>
+<ol type="1">
+<li>核對 <a href="../knowledge/review-policy.html">規則</a>、四份主題頁、研究設計（見原專案）、初審與覆核規格、證據矩陣及五份既有案例。原案例與示例均未納入評分，尤其排除刻意安排漏判的展示案例 04。</li>
+<li>新建 <a href="test-cases.json">10 份虛構申請</a>，由設計端依條文逐案標記，將 <a href="expected-results.json">預期答案</a> 與 <a href="protocol.html">分析計畫</a> 在測試前分開保存。未用 JavaScript 的判斷反填預期值。封存前僅呼叫 tag 生成表單編號。</li>
+<li>每案另開無上層對話的受測工作。B 只接收單一申請與同版規則、知識庫、證據表及作答格式。所有初稿先保存。C 另開乾淨工作，給予同一份申請與規範、封存的同案 B 初稿和七項 Reflection 清單，未提供 A 或參照答案。</li>
+<li>在 B、C 封存後，才以 Node.js v24.24.0 執行原始 <a href="../assets/engine.js">assets/engine.js</a> 的 review 函式，將 10 案實際輸出存入 A。三組字母代表方法，實際執行順序為 B、C、A。</li>
+<li>比對原始結果，再合併為 10 份可供 v2.0 驗證的 JSON。計分依原始 30 份輸出，沒有取用既有展示答案、事後修正或選擇最佳回覆。</li>
+</ol>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>階段</th>
+<th>台灣時間 UTC+08:00</th>
+<th>保存證據</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>參照答案及分析計畫封存</td>
+<td>23:40:55</td>
+<td>基準摘要（見原專案）</td>
+</tr>
+<tr class="even">
+<td>初審與覆核題本鎖定</td>
+<td>23:41:40</td>
+<td>提示詞摘要（見原專案）</td>
+</tr>
+<tr class="odd">
+<td>B 初稿全部封存</td>
+<td>23:43:30</td>
+<td>逐份時間與 SHA-256（見原專案）</td>
+</tr>
+<tr class="even">
+<td>C 覆核全部封存</td>
+<td>23:45:46</td>
+<td>逐份時間與 SHA-256（見原專案）</td>
+</tr>
+<tr class="odd">
+<td>A 固定規則實跑</td>
+<td>23:45:46.946 起</td>
+<td>Node 執行清單，原始時間為 UTC（見原專案）</td>
+</tr>
+</tbody>
+</table></div>
+<p>受測端使用本工作階段的 Codex 生成式模型。B、C 沿用主工作階段模型設定，每案各一次，共 20 次生成。介面未提供可獨立核對的完整模型建置版、temperature、top-p 或 seed。C 是以同系列模型對初稿做的分階段自我覆核，不是第二位專家。隔離方式為不同對話及指定單題檔案，未使用實體分離工作區。摘要可驗證檔案一致性，並非第三方時間戳。</p>
+<h2 id="2-如何計分">2. 如何計分</h2>
+<p>一案逐一檢查 R01 到 R08。每組有 <strong>10 × 8 = 80 個判斷位置</strong>。同一案的同一規則只記一次，例如修改和刪除合併為 R03。不同案件出現同一規則則分別計數。預期問題共 15 項，未標記問題共 65 個位置。問題指正式列出的中或高風險，單純提到規則或列為待確認均不算報出問題。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>符號</th>
+<th>白話說明</th>
+<th>本輪例子</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TP 正確辨識</td>
+<td>標記有，受測結果也列出</td>
+<td>T02 的 R02</td>
+</tr>
+<tr class="even">
+<td>FP 多列</td>
+<td>標記沒有，受測結果卻列出</td>
+<td>本輪三組均沒有</td>
+</tr>
+<tr class="odd">
+<td>FN 遺漏</td>
+<td>標記有，受測結果沒列</td>
+<td>A 在 T10 的 R01</td>
+</tr>
+<tr class="even">
+<td>TN 都未列</td>
+<td>標記和受測結果都沒列為問題</td>
+<td>T01 的八個位置。待確認也可能落在這類，不能推論已驗證安全。</td>
+</tr>
+</tbody>
+</table></div>
+<p>先合併全組所有 TP、FP、FN，再計算微平均（micro average）。風險編號正確但等級不同，仍算編號命中，另報等級差異。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>指標</th>
+<th>公式</th>
+<th>分母及含義</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Precision 精確率</td>
+<td>TP ÷ (TP + FP)</td>
+<td>所有報出的問題。報出的問題裡有多少符合標記？</td>
+</tr>
+<tr class="even">
+<td>Recall 召回率</td>
+<td>TP ÷ (TP + FN)</td>
+<td>所有事前標記的問題。該找到的問題找到了多少？</td>
+</tr>
+<tr class="odd">
+<td>F1-score</td>
+<td>2TP ÷ (2TP + FP + FN)</td>
+<td>兩倍命中量加上多列與漏列，亦即報出數加上標記數。綜合精確率與召回率。</td>
+</tr>
+</tbody>
+</table></div>
+<p>各指標的分母分開檢查，為零時記 NA，機器檔用 null。T01 無預期或實際問題，該案三項指標均為 NA，但兩個空集合算一致。若有應找的問題卻一項都未報，Precision 為 NA，Recall 和以計數式計算的 F1 均為 0。缺測不當作沒有問題。這次三組皆有完整輸出。</p>
+<h2 id="3-實測結果與代入過程">3. 實測結果與代入過程</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>方法</th>
+<th style="text-align: right;">TP</th>
+<th style="text-align: right;">FP</th>
+<th style="text-align: right;">FN</th>
+<th style="text-align: right;">TN</th>
+<th style="text-align: right;">Precision</th>
+<th style="text-align: right;">Recall</th>
+<th style="text-align: right;">F1-score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A　JavaScript</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">100.00%</td>
+<td style="text-align: right;">93.33%</td>
+<td style="text-align: right;">96.55%</td>
+</tr>
+<tr class="even">
+<td>B　生成式 AI 初審</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">100.00%</td>
+<td style="text-align: right;">100.00%</td>
+<td style="text-align: right;">100.00%</td>
+</tr>
+<tr class="odd">
+<td>C　Reflection 後</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">100.00%</td>
+<td style="text-align: right;">100.00%</td>
+<td style="text-align: right;">100.00%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> 報出 14 項，14 項均符合。Precision = 14 ÷ (14 + 0) = 100%。Recall = 14 ÷ (14 + 1) = 93.33%。F1 = 28 ÷ (28 + 0 + 1) = 28/29 ≈ 96.55%。</li>
+<li><strong>B</strong> 報出 15 項。Precision = 15 ÷ 15 = 100%。Recall = 15 ÷ 15 = 100%。F1 = 30 ÷ (30 + 0 + 0) = 100%。</li>
+<li><strong>C</strong> 報出 15 項。Precision = 15 ÷ 15 = 100%。Recall = 15 ÷ 15 = 100%。F1 = 30 ÷ (30 + 0 + 0) = 100%。</li>
+</ul>
+<p>A 的精確率雖為 100%，仍有漏判。若只看報出的 14 項，確實沒有誤報。回到全部 15 項應辨識的問題，才看得出少了一項。百分比四捨五入至小數點後兩位。</p>
+<h2 id="4-一致性與漏判位置">4. 一致性與漏判位置</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>相對於事前標記</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>問題清單全同的案件</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+</tr>
+<tr class="even">
+<td>命中問題的逐條等級相同</td>
+<td style="text-align: right;">14/14</td>
+<td style="text-align: right;">15/15</td>
+<td style="text-align: right;">15/15</td>
+</tr>
+<tr class="odd">
+<td>整體風險等級相同</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+</tr>
+<tr class="even">
+<td>審查建議相同</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+</tr>
+<tr class="odd">
+<td>高風險被降級</td>
+<td style="text-align: right;">0/7</td>
+<td style="text-align: right;">0/7</td>
+<td style="text-align: right;">0/7</td>
+</tr>
+<tr class="even">
+<td>高風險卻建議可送人工審核</td>
+<td style="text-align: right;">0/7</td>
+<td style="text-align: right;">0/7</td>
+<td style="text-align: right;">0/7</td>
+</tr>
+<tr class="odd">
+<td>低風險被建議暫緩</td>
+<td style="text-align: right;">0/1</td>
+<td style="text-align: right;">0/1</td>
+<td style="text-align: right;">0/1</td>
+</tr>
+</tbody>
+</table></div>
+<p>等級和建議逐案比，分母為有效案件數。兩兩比較用共同有效案件，本輪均為 10。高風險及低風險子群分別用預期為高的 7 案與低的 1 案。三組各有 1 案低、2 案中、7 案高，分別建議可送人工審核、退回補件與暫緩。人工審核不等同批准。</p>
+<p><strong>唯一的正式漏判出現在 T10。</strong> 用途寫明會交由生成式人工智慧模型分類，但使用生成式 AI 這一欄選了否。固定詞表沒有涵蓋此措辭。A 抓到其餘六項，漏列 R01。B 和 C 都列出 R01，並把 R06 留待釐清，沒有推論服務是否經審查。其他高風險已足以觸發暫緩，故建議沒有差異。另見 <a href="comparison.html">T10 的條款與原文</a>。</p>
+<p>按事前分層，79 個非特別指定語意的位置有 14 項正例，各組均命中 14 項、無多列。唯一指定的語意位置為 T10 的 R01，A 未辨識，B、C 均辨識。<strong>只有一個語意正例，無法估計普遍語意辨識能力。</strong> 其他仍應人工確認的事項包括欄位必要性、帳號是否真正分開、去識別效果、AI 資料流向與日誌是否確實保留。</p>
+<h2 id="5-reflection-與引用">5. Reflection 與引用</h2>
+<p>10 份 C 均保留七個具名檢核結果。B 到 C 在 80 個位置有 0 項新增、0 項移除、0 項改級。整體風險等級與建議各有 0/10 案改變。修正淨數 = 0 項修對 − 0 項改錯 = 0。F1 差為 0 個百分點。B 原錯項為 0，修正成功率 0/0 應記 NA。沒有證據顯示本輪 Reflection 提升判別表現，也無法據此宣稱其他情境無效。</p>
+<p>A 的 80 個內建規則條目均可對應知識庫。B、C 各有 67 組引用配對，均符合矩陣且覆蓋 15/15 項問題。每組 59 組純院規、8 組帶外部來源。依 <a href="citation-audit.html">逐案引用查核</a>，本批未發現代號不存在、配對錯誤或明顯超出來源用途的主張。外部主張的內容判讀尚無獨立專家確認。</p>
+<h2 id="6-可以下的結論">6. 可以下的結論</h2>
+<p>本次可說明 A 在這套題目遺漏一個語意矛盾，B、C 在本輪與參照標記一致。若要改善固定規則，可另建含否定語句、同義改寫和跨欄位矛盾的新測試集，再測試規則修改是否同時增加誤報。<strong>本輪保持原始引擎與事前標記不變。</strong></p>
+<p>這十案使用虛構條件，且與既定院規高度相關。模型每案只生成一次，尚未評估重測信度，參照答案未經醫療資訊安全專家驗證，專案也未部署於醫療機構。詳見 <a href="limitations.html">限制與下一步</a>。本報告不代表臨床效益或法規認證，不產生授權。</p>
+<h2 id="7-核對數字">7. 核對數字</h2>
+<p><a href="results.csv">每案結果</a> 共 10 列。<a href="rule-results.csv">逐條判斷</a> 共 240 列，分為三組各 80 個位置。<a href="citation-results.csv">引用明細</a> 共 20 列。<a href="metrics.json">計算結果</a> 含每個規則、分層、兩兩一致性與分母。可依 <a href="replay.html">操作說明</a> 離線驗證。</p>
+</main></body></html>

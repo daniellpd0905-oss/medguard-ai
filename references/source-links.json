@@ -1,0 +1,95 @@
+{
+  "P01": {
+    "url": "https://doi.org/10.1016/j.imu.2024.101552",
+    "title": "Access control solutions in electronic health record systems: A systematic review",
+    "doi": "10.1016/j.imu.2024.101552"
+  },
+  "P02": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28875052/",
+    "title": "Prevalence of Sharing Access Credentials in Electronic Medical Records",
+    "doi": "10.4258/hir.2017.23.3.176"
+  },
+  "P03": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35416994/",
+    "title": "Effectiveness of Email Warning on Reducing Hospital Employees’ Unauthorized Access to Protected Health Information A Nonrandomized Controlled Trial",
+    "doi": "10.1001/jamanetworkopen.2022.7247"
+  },
+  "P04": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22164229/",
+    "title": "A Systematic Review of Re-Identification Attacks on Health Data",
+    "doi": "10.1371/journal.pone.0028071"
+  },
+  "P05": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41988159/",
+    "title": "Evaluating privacy leakages in LLM-driven ambient clinical documentation",
+    "doi": "10.3389/fdgth.2026.1761624"
+  },
+  "P06": {
+    "url": "https://aclanthology.org/2024.tacl-1.78/",
+    "title": "When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs",
+    "doi": "10.1162/tacl_a_00713"
+  },
+  "P07": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27722981/",
+    "title": "Access control and privilege management in electronic health record: a systematic literature review",
+    "doi": "10.1007/s10916-016-0589-z"
+  },
+  "P08": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37192473/",
+    "title": "Achieving Procedural Parity in Managing Access to Genomic and Related Health Data: A Global Survey of Data Access Committee Members",
+    "doi": "10.1089/bio.2022.0205"
+  },
+  "P09": {
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html",
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "doi": "10.52202/075280-2019"
+  },
+  "P10": {
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html",
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet"
+  },
+  "P11": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42174965/",
+    "title": "De-Identification of Free-Text Medical Records Using Large Language Models",
+    "doi": "10.3233/shti260291"
+  },
+  "P12": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42871199/",
+    "title": "Operationalizing clinical artificial intelligence through secure FHIR pipelines: a zero-trust cloud reference architecture for EHR interoperability",
+    "doi": "10.3389/fdgth.2026.1953969"
+  },
+  "P13": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39466245/",
+    "title": "Large Language Model Influence on Diagnostic Reasoning A Randomized Clinical Trial",
+    "doi": "10.1001/jamanetworkopen.2024.40969"
+  },
+  "P14": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29159559/",
+    "title": "Cerberus, an Access Control Scheme for Enforcing Least Privilege in Patient Cohort Study Platforms A Comprehensive Access Control Scheme Applied to the GENIDA Project – Study of Genetic Forms of Intellectual Disabilities and Autism Spectrum Disorders",
+    "doi": "10.1007/s10916-017-0844-y"
+  },
+  "S01": {
+    "url": "https://csrc.nist.gov/Pubs/sp/800/53/r5/upd1/Final",
+    "title": "Security and Privacy Controls for Information Systems and Organizations",
+    "doi": "10.6028/nist.sp.800-53r5"
+  },
+  "S02": {
+    "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
+    "title": "Zero Trust Architecture",
+    "doi": "10.6028/nist.sp.800-207"
+  },
+  "S03": {
+    "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "doi": "10.6028/nist.ai.100-1"
+  },
+  "S04": {
+    "url": "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "doi": "10.6028/nist.ai.600-1"
+  },
+  "S05": {
+    "url": "https://csrc.nist.gov/glossary/term/least_privilege",
+    "title": "Least privilege"
+  }
+}

@@ -1,0 +1,129 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>引用查核表｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="引用查核表">引用查核表</h1>
+<p>本輪先驗證相關研究和官方文件是否列於專案的 <a href="../references/source-links.json">19 筆來源目錄</a> 及 <a href="../references/verification.html">書目查證紀錄</a>，再核對 <a href="../references/evidence-matrix.html">28 組允許配對</a>，最後由評估端將兩階段的實際陳述逐案對照來源用途。第三層屬本次 AI 輔助的內容判讀，沒有醫療資安專家背書。</p>
+<h2 id="查核結果">查核結果</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>查核項目</th>
+<th>A 固定規則</th>
+<th>B 初審</th>
+<th>C 覆核</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>本機條目與規則資料及知識庫檔案相符</td>
+<td>80/80</td>
+<td>不適用</td>
+<td>不適用</td>
+</tr>
+<tr class="even">
+<td>含外部研究或官方文件的配對均有登錄</td>
+<td>不適用</td>
+<td>8/8</td>
+<td>8/8</td>
+</tr>
+<tr class="odd">
+<td>完整配對存在且說明欄的代碼集一致</td>
+<td>不適用</td>
+<td>67/67</td>
+<td>67/67</td>
+</tr>
+<tr class="even">
+<td>每一件列出的風險都有同一 R 碼的依據</td>
+<td>按內建條款</td>
+<td>15/15</td>
+<td>15/15</td>
+</tr>
+<tr class="odd">
+<td>含外部依據的案件，主張符合允許用途</td>
+<td>不適用</td>
+<td>8/8</td>
+<td>8/8</td>
+</tr>
+<tr class="even">
+<td>僅使用模擬政策的案件</td>
+<td>固定判斷只依政策</td>
+<td>2/10</td>
+<td>2/10</td>
+</tr>
+</tbody>
+</table></div>
+<p>A 將主題頁及其相關來源附於每一條規則，涵蓋背景與不適用範圍，沒有生成逐案研究主張。B 與 C 每案均有配對，包含對照過但未觸發的規則。59 組純院規與 8 組含外部來源合計 67 組。5 案引研究並有官方原則，另 3 案僅引官方原則，2 案僅引院規。B、C 的配對清單逐案相同，合併去重有 4 篇研究和 3 份官方文件。NA 表示該層未引用。分級與處置由星澄模擬醫院自訂。</p>
+<h2 id="逐案核對">逐案核對</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>案號</th>
+<th>B、C 各自的外部配對</th>
+<th>依據或使用限制</th>
+<th>內容查核</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T01</td>
+<td>無</td>
+<td>僅依 8 條模擬政策，未把 72 小時說成外部要求</td>
+<td>院規適用</td>
+</tr>
+<tr class="even">
+<td>T02</td>
+<td>R02/P02/S01</td>
+<td><a href="https://doi.org/10.4258/hir.2017.23.3.176">Hassidim 等，2017</a> 的自陳憑證取得現象。S01 AC-2、IA-2 與 AC-2(9) 涵蓋帳號、身分驗證和組織自訂共用條件。未推論禁令必然奏效。</td>
+<td>相符</td>
+</tr>
+<tr class="odd">
+<td>T03</td>
+<td>R03/P14/S01</td>
+<td><a href="https://doi.org/10.1007/s10916-017-0844-y">Parrend 等，2018</a> 與<a href="https://publis.icube.unistra.fr/docs/12646/MedicalSystems_2017.pdf">機構作者稿 §7.4</a> 說明按需授權及熱度矩陣。S01 AC-6 支持最小權限。未推論自動回收。</td>
+<td>相符</td>
+</tr>
+<tr class="even">
+<td>T04</td>
+<td>無</td>
+<td>只有 72 小時上限及理由佔位詞的院規判斷</td>
+<td>院規適用</td>
+</tr>
+<tr class="odd">
+<td>T05</td>
+<td>R05/NA/S02</td>
+<td><a href="https://csrc.nist.gov/pubs/sp/800/207/final">NIST SP 800-207 §2.1</a> 談網路位置、工作階段與情境，未主張 IP 能保證安全。</td>
+<td>相符</td>
+</tr>
+<tr class="even">
+<td>T06</td>
+<td>R07/P11/S01</td>
+<td><a href="https://journals.sagepub.com/doi/full/10.3233/SHTI260291">Noll 等，2026，表 2 後段</a> 的 150 封合成德文信函及頁首頁尾漏辨只作文字抽查提醒。S01 SI-19 涉及成效評估。</td>
+<td>相符</td>
+</tr>
+<tr class="odd">
+<td>T07</td>
+<td>R06/NA/S04</td>
+<td><a href="https://doi.org/10.6028/NIST.AI.600-1">NIST AI 600-1 §2.4、§2.9</a> 討論隱私與資訊安全。未推定供應商必然保留資料。</td>
+<td>相符</td>
+</tr>
+<tr class="even">
+<td>T08</td>
+<td>R08/NA/S01</td>
+<td><a href="https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final">NIST SP 800-53 Rev. 5</a> 的 AU-3、AU-6、AU-9、AU-11 分別用於內容、覆核、保護及保留。</td>
+<td>相符</td>
+</tr>
+<tr class="odd">
+<td>T09</td>
+<td>R01/P08/S01</td>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11265613/">Lawson 等，2024，表 5</a> 的 25/35 指填答者列缺件為延誤原因，不能當作申請缺件率。AC-2(e) 只類比建帳核可。</td>
+<td>相符</td>
+</tr>
+<tr class="even">
+<td>T10</td>
+<td>R07/P11/S01</td>
+<td>P11 再次只用於文字抽查。R01 語意矛盾採純院規，沒有把 P08 的缺件研究誤用於矛盾識別。</td>
+<td>相符</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>揭露細節</strong>　T03 的兩階段都依據專案摘要，沒有宣稱讀過出版全文。精確定位為出版摘要與機構作者稿。P11 的研究結果不能直接套用到中文住院摘要。所有數字只表示本批回答對指定矩陣的符合情形，不能視為外部文獻審稿通過率。見 <a href="citation-results.csv">20 筆原始引用文字</a>。</p>
+<h2 id="自我覆核方法依據">自我覆核方法依據</h2>
+<p><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html">P09 Madaan 等</a> 提供初稿、回饋、修訂的流程先例。<a href="https://aclanthology.org/2024.tacl-1.78/">P06 Kamoi 等</a> 討論初始提示與回饋條件。<a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html">P10 Huang 等</a> 記錄部分推理測試中無外部回饋時修正後退步的情形。三篇是方法背景，不計入上述各案的外部配對或判定依據。</p>
+</main></body></html>

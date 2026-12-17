@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>最小權限與資料最小化｜R03、R07｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="最小權限與資料最小化r03r07">最小權限與資料最小化｜R03、R07</h1>
+<p><a href="https://csrc.nist.gov/glossary/term/least_privilege">S05，CSRC Glossary</a> 與 <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf">S01，SP 800-53 Rev. 5 AC-6</a> 的重點是只保留執行任務所需的最低權限。資料範圍回答「看多少」，操作權限回答「能做什麼」。兩者需分開審查。</p>
+<h2 id="先把問題縮成最少欄位">先把問題縮成最少欄位</h2>
+<p>若只比較門診量，需要月份與人次，通常用不到每位病人的詳細紀錄。分析急診分流可先考慮檢傷級別與等候時間區間。限定研究期間、科別與族群，避免取得全院病歷。若對方沒有提供必要期間或目的，提出問題，不能替他猜測。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>操作</th>
+<th>風險與院內處理</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>讀取</td>
+<td>唯讀仍可能看見敏感內容，核對所需欄位</td>
+</tr>
+<tr class="even">
+<td>下載</td>
+<td>產生副本。另審匯出必要性、保存位置、存取者、刪除計畫。一般表單先退補</td>
+</tr>
+<tr class="odd">
+<td>修改</td>
+<td>可能改變原始紀錄。一般研究暫緩，考慮以合成副本進行轉換</td>
+</tr>
+<tr class="even">
+<td>刪除</td>
+<td>可能破壞完整性與可追溯性。一般研究暫緩，排除樣本可在分析階段用篩選條件處理</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="去識別化的限制">去識別化的限制</h2>
+<p><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf">S01，NIST SP 800-53 Rev. 5 SI-19</a> 提到移除指定個人識別資訊並評估去識別化效果。移除姓名後，稀有診斷、精確日期及小地區組合仍可能具有辨識力。可合併年齡層、模糊日期、抑制過小群組並評估可連結性。P04 的回顧存在樣本與處理標準限制，不應引用固定機率保證安全。</p>
+<p>院內 R07 同時看敏感程度、是否去識別與 AI 使用狀況。未去識別且用 AI 或資料為敏感以上時暫緩，其餘未完成者退補。若 AI 或敏感性未知，未完成者至少列中並補件。若勾已完成但目的明示「仍含可識別資訊」，依 R01 先澄清，R07 待確認。已完成只代表申請聲明，網頁不會讀取、轉換或驗證任何病歷。原始敏感程度和處理狀態是兩個欄位，可以同時是高度敏感與已去識別。</p>
+<p>另見 <a href="review-policy.html">判定表</a>、<a href="ai-security.html">AI 安全</a> 與 <a href="../references/verification.html">P04 及更正</a>。</p>
+<h2 id="證據與適用限制">證據與適用限制</h2>
+<p>P14 的 GENIDA 案例支持按工作需要限制權限。作者稿 §7.4 的熱度矩陣讓管理者檢視已授與實際使用的權限，不能據此認定實作自動回收。P11 使用 150 封合成德文信函，表 2 後說明漏辨集中於頁首頁尾。本院建議人工抽查主文及頁首頁尾，另把附件列為延伸檢查。該研究未測試附件或真實中文文本，不能把勾選完成或高 F1 視作零殘留。網頁不進行文字去識別。</p>
+<p>參見<a href="../references/evidence-matrix.html">證據對照表</a>與<a href="../references/verification.html">查證範圍</a>。</p>
+<p>補件比較把 R03 的各種操作與全院範圍分列。例如原本要求修改及下載，取消修改後若仍下載，R03 由高變中，下載仍需處理。清空所有操作則 R01 缺件，原操作問題待確認。R07 不會把去識別化欄位留白算成已完成。</p>
+</main></body></html>

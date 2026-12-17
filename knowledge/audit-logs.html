@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>稽核紀錄與責任追蹤｜R08｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="稽核紀錄與責任追蹤r08">稽核紀錄與責任追蹤｜R08</h1>
+<p><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf">S01，NIST SP 800-53 Rev. 5</a> 可依 AU-3 查事件內容，AU-6 查覆核與分析，AU-9 查保護，AU-11 查保留。P03 的研究將發現事件與後續警示連結起來，不能據此推定記錄本身能阻止所有事件。</p>
+<h2 id="本院模擬規則">本院模擬規則</h2>
+<p>R08 明示不保留為高風險，未填按 R01 補件。人工承辦時要問誰能讀取紀錄、多久覆核一次、保留依據及誰能銷毀。紀錄需防篡改、限制檢視、定期比對申請單與事件。避免在事件中複製病歷、密碼或完整 AI 提示內容。</p>
+<p>模擬器同時記錄成功與拒絕事件。每筆記下模擬時間、個別代號、來源、操作、結果、原因，以及當次許可條件快照。修改下一次事件不會倒改前一筆。即使申請表選擇「否」，練習仍會顯示紀錄，因為兩者獨立。這是頁面記憶體中的教學清單，沒有不可竄改或長期保存能力。</p>
+<h2 id="覆核練習">覆核練習</h2>
+<p>案例 03 的 RES-003 從 192.0.2.10 嘗試讀取。帳號與來源符合，但 10:02 晚於 09:00。覆核時並列請求時間與截止條件，確認是否要重新申請，不得把拒絕直接解讀為惡意。</p>
+<p>另見 <a href="review-policy.html">判定表</a>、<a href="access-control.html">期限邊界</a> 與 <a href="../references/verification.html">P03</a>。</p>
+<h2 id="證據與適用限制">證據與適用限制</h2>
+<p>依 P12 的架構設計思路，事件同時附上當時的核對條件。P03 僅供參考。作者對試驗設計的標示及方法段文字有疑點，介入包括發送警示，其結果不構成這個離線清單具有相同成效的證據。</p>
+<p>參見<a href="../references/evidence-matrix.html">證據對照表</a>與<a href="../references/verification.html">查證範圍</a>。</p>
+<p>R08 採 R08/NA/S01 說明原則，或只列本院規則。P01 只描述課責研究分布。P12 為架構提案。三者均未測試這份清單的防護效益。</p>
+<h2 id="匯出範圍">匯出範圍</h2>
+<p>CSV 與 JSON 僅列本頁的獨立模擬紀錄及條件，包含人工執行或案例預載標記，按新至舊輸出。事件時間與起訖均為 UTC+08:00。CSV 為方便檢視會在可能觸發試算表公式的欄位前加單引號。JSON 保留模擬器實際比對值。匯出檔不具防竄改能力，沒有憑證或授權效力。</p>
+</main></body></html>

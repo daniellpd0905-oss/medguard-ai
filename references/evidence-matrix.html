@@ -1,0 +1,721 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>證據對照表｜MedGuard AI v2.0｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="證據對照表medguard-ai-v20">證據對照表｜MedGuard AI v2.0</h1>
+<p>本表逐一評估「來源能否支持指定主張」。同一篇論文可直接支持一個現象，對另一項結論則不適用。分類不表示研究品質分數。風險與處置只依 <a href="../knowledge/review-policy.html">R01–R08 模擬院規</a>。</p>
+<h2 id="判讀方式">判讀方式</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>分類</th>
+<th>判準</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>直接支持</td>
+<td>直接研究所述現象、機制或流程。效度限於原研究條件。</td>
+</tr>
+<tr class="even">
+<td>間接支持</td>
+<td>可類比的鄰近任務、族群或機制，轉用需再驗證。</td>
+</tr>
+<tr class="odd">
+<td>背景理論</td>
+<td>提供分類或設計構想，不提供本功能的效果估計。</td>
+</tr>
+<tr class="even">
+<td>僅供參考</td>
+<td>只用於提問或辨識限制，不能作為該功能的正式判據。</td>
+</tr>
+<tr class="odd">
+<td>缺乏充分證據</td>
+<td>議題相關但該特定主張未被驗證。</td>
+</tr>
+<tr class="even">
+<td>不適用</td>
+<td>研究對象、介入或結果與所問主張不相符。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="八項規則速查">八項規則速查</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>規則</th>
+<th>相關研究，含閱讀背景</th>
+<th>官方原則</th>
+<th>本機目的</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R01 必填資料完整性</td>
+<td>P08</td>
+<td>S01、S04</td>
+<td>讓審核者從同一組資料辨認目的與責任人。</td>
+</tr>
+<tr class="even">
+<td>R02 帳號與責任歸屬</td>
+<td>P02、P01</td>
+<td>S01</td>
+<td>讓每筆操作可對應到個別使用者。</td>
+</tr>
+<tr class="odd">
+<td>R03 最小權限</td>
+<td>P14、P01</td>
+<td>S01、S05</td>
+<td>讓資料範圍及操作符合研究問題。</td>
+</tr>
+<tr class="even">
+<td>R04 授權時間與期限</td>
+<td>P07、P12</td>
+<td>S01、S02</td>
+<td>避免使用期限不明或期滿後繼續沿用。</td>
+</tr>
+<tr class="odd">
+<td>R05 存取來源限制</td>
+<td>P07</td>
+<td>S02</td>
+<td>使來源與身分、時間和操作能共同核對。</td>
+</tr>
+<tr class="even">
+<td>R06 生成式 AI 使用環境</td>
+<td>P05、P12</td>
+<td>S03、S04</td>
+<td>分辨外部處理環境是否已有審查聲明，提示後續查證。</td>
+</tr>
+<tr class="odd">
+<td>R07 敏感資料與去識別化</td>
+<td>P04、P11</td>
+<td>S01、S04</td>
+<td>辨識資料最小化不足與可能的識別殘留。</td>
+</tr>
+<tr class="even">
+<td>R08 稽核紀錄</td>
+<td>P03、P01、P12</td>
+<td>S01</td>
+<td>讓日後覆核者能還原當時的條件及拒絕原因。</td>
+</tr>
+</tbody>
+</table></div>
+<p>A 研究描述發現及限制。B 官方資料提供控制、風險框架或詞義。C 模擬院規決定教學分級。下列 R/P/S 組合由 <a href="evidence.json">evidence.json</a> 同步產生。只可引用列出的完整組合，且要符合其用途。NA 代表該層未引用，不是來源編號。每條都允許只列本院政策。</p>
+<h2 id="r01-必填資料完整性">R01　必填資料完整性</h2>
+<p>讓審核者從同一組資料辨認目的與責任人。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P08</td>
+<td>直接支持</td>
+<td>委員將申請缺漏列為延誤原因，僅限缺件議題。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S01、S04。S01 AC-2(e) 涉及建立帳號的核可，S04 §2.9 涉及提示注入。兩者回答不同問題。</p>
+<p><strong>C　模擬院規</strong>　缺漏、格式錯誤、用途含糊、可疑指示或明顯矛盾為中，退補。語意矛盾由 Agent 或人工檢視。</p>
+<p><strong>實作方式</strong>　欄位、整數、選項、日期、去標點後的目的詞表、可疑指示與去識別及 AI 聲明衝突。Agent 再查語意。</p>
+<p><strong>適用限制</strong>　欄位、正整數範圍、範例字詞、矛盾處置及分級均自訂。P08 未研究提示注入。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R01/P08/S01</td>
+<td>缺件影響申請流程，AC-2(e) 僅涉及建立帳號的核可。</td>
+</tr>
+<tr class="even">
+<td>R01/NA/S01</td>
+<td>建立帳號的核可原則。</td>
+</tr>
+<tr class="odd">
+<td>R01/NA/S04</td>
+<td>不可信指示，限 §2.9。未引用問卷。</td>
+</tr>
+<tr class="even">
+<td>R01/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="r02-帳號與責任歸屬">R02　帳號與責任歸屬</h2>
+<p>讓每筆操作可對應到個別使用者。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P02</td>
+<td>直接支持</td>
+<td>取得他人憑證的自陳現象。</td>
+</tr>
+<tr class="even">
+<td>P01</td>
+<td>背景理論</td>
+<td>識別、驗證與課責分工。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S01。IA-2、AC-2 涉及識別及帳號管理。AC-2(9) 可按組織定義的條件限制共用帳號。</p>
+<p><strong>C　模擬院規</strong>　共用帳號列高風險。</p>
+<p><strong>實作方式</strong>　比對帳號方式，另保留申請代號與人數。</p>
+<p><strong>適用限制</strong>　宣稱一人一帳不保證實際未共用，禁止共用是本院政策。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R02/P02/S01</td>
+<td>憑證共用現象與人員識別。</td>
+</tr>
+<tr class="even">
+<td>R02/NA/S01</td>
+<td>帳號管理與個別識別。</td>
+</tr>
+<tr class="odd">
+<td>R02/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="r03-最小權限">R03　最小權限</h2>
+<p>讓資料範圍及操作符合研究問題。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P14</td>
+<td>直接支持</td>
+<td>研究平台按需授權與檢討未用權限。</td>
+</tr>
+<tr class="even">
+<td>P01</td>
+<td>背景理論</td>
+<td>授權與識別分開分析。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S01、S05。AC-6 與最小權限定義要求限於必要權限。</p>
+<p><strong>C　模擬院規</strong>　全院完整病歷、修改或刪除任一為高。無前述項目且含下載為中。單一類型唯讀可續審。</p>
+<p><strong>實作方式</strong>　檢查類型與操作集合，列出所有超額操作。</p>
+<p><strong>適用限制</strong>　無法驗證具體欄位的必要性。各操作等級屬教學設定。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R03/P14/S05</td>
+<td>按需授權及詞彙定義。</td>
+</tr>
+<tr class="even">
+<td>R03/P14/S01</td>
+<td>研究平台與 AC-6 最小權限原則。</td>
+</tr>
+<tr class="odd">
+<td>R03/NA/S01</td>
+<td>僅 AC-6。</td>
+</tr>
+<tr class="even">
+<td>R03/NA/S05</td>
+<td>僅最小權限定義。</td>
+</tr>
+<tr class="odd">
+<td>R03/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="r04-授權時間與期限">R04　授權時間與期限</h2>
+<p>避免使用期限不明或期滿後繼續沿用。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P07</td>
+<td>背景理論</td>
+<td>電子病歷權限設計可考慮時間。</td>
+</tr>
+<tr class="even">
+<td>P12</td>
+<td>背景理論</td>
+<td>再評估與到期條件應隨決策保留。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S01、S02。S01 AC-2(2) 在組織自訂時間後自動移除或停用暫時、緊急帳號。S02 §2.1 第 3、4 項提及工作階段與時間。</p>
+<p><strong>C　模擬院規</strong>　起訖有效且正時長不超過 72 小時符合。逆序或零時長為中，退補。超時亦為中，缺理由或僅填佔位詞退補，有非佔位理由送人工核實。事件開始含、結束不含。</p>
+<p><strong>實作方式</strong>　依 UTC+8 計算分鐘差，獨立比較模擬事件與許可區間。</p>
+<p><strong>適用限制</strong>　帳號期限與研究許可不同。沒有研究證明 72 小時最佳，網頁也不發短效金鑰。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R04/P07/S02</td>
+<td>只說明時間可作為情境屬性。</td>
+</tr>
+<tr class="even">
+<td>R04/NA/S02</td>
+<td>工作階段與請求時間。</td>
+</tr>
+<tr class="odd">
+<td>R04/NA/S01</td>
+<td>僅類比暫時與緊急帳號到期管理。</td>
+</tr>
+<tr class="even">
+<td>R04/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="r05-存取來源限制">R05　存取來源限制</h2>
+<p>使來源與身分、時間和操作能共同核對。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P07</td>
+<td>背景理論</td>
+<td>位置屬情境資訊，空間條件不能等同特定 IP。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S02。§2.1 第 2–4 項將位置視為多個情境條件之一。</p>
+<p><strong>C　模擬院規</strong>　無來源限制為高，指定院內 IP 或研究 VPN 可續審。</p>
+<p><strong>實作方式</strong>　表單核對限制類型，模擬器另做範例 IPv4 精確比對。</p>
+<p><strong>適用限制</strong>　P07 只作情境背景。沒有研究比較本院的 IP 與 VPN 選項，也未偵測實體來源或裝置。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R05/NA/S02</td>
+<td>§2.1 第 2–4 項。位置不單獨建立信任。</td>
+</tr>
+<tr class="even">
+<td>R05/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="r06-生成式-ai-使用環境">R06　生成式 AI 使用環境</h2>
+<p>分辨外部處理環境是否已有審查聲明，提示後續查證。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P05</td>
+<td>間接支持</td>
+<td>提醒人工檢查第三人資訊，限輸出層面。</td>
+</tr>
+<tr class="even">
+<td>P12</td>
+<td>背景理論</td>
+<td>變更目的地後應重新核對原決策。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S03、S04。AI RMF 關注風險治理，AI 600-1 §2.4、§2.9 涵蓋資訊揭露與安全風險。</p>
+<p><strong>C　模擬院規</strong>　使用未確認的外部 AI 為高，與去識別化分開判定。</p>
+<p><strong>實作方式</strong>　使用 AI 時必填環境，缺環境交 R01。未確認外部服務觸發 R06。未使用則環境不適用。目的與使用或位置聲明衝突且無法確定環境時，R01 退補，R06 待確認。</p>
+<p><strong>適用限制</strong>　研究不證明供應商安全或留存條件。本機僅讀聲明，未審查契約、輸出或真實環境。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R06/NA/S04</td>
+<td>§2.4 與 §2.9 的隱私及資訊安全風險。</td>
+</tr>
+<tr class="even">
+<td>R06/NA/S03</td>
+<td>AI 風險治理與人工責任。</td>
+</tr>
+<tr class="odd">
+<td>R06/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="r07-敏感資料與去識別化">R07　敏感資料與去識別化</h2>
+<p>辨識資料最小化不足與可能的識別殘留。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P04</td>
+<td>直接支持</td>
+<td>既有再識別證據的異質性與推論限制。</td>
+</tr>
+<tr class="even">
+<td>P11</td>
+<td>直接支持</td>
+<td>合成德文信函中的頁首頁尾漏辨。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S01、S04。SI-19 關注去識別與效果評估。AI 600-1 §2.4 討論個資揭露。</p>
+<p><strong>C　模擬院規</strong>　未完成去識別且具敏感性或使用 AI，任一條件成立即高。明示未完成但未見上述條件則至少中，缺欄另列 R01。</p>
+<p><strong>實作方式</strong>　交叉比對敏感程度、去識別與 AI 欄位，提醒檢查文字及頁首頁尾。</p>
+<p><strong>適用限制</strong>　本機僅檢查聲明。合成德文信函結果不能直接外推到中文病歷。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R07/P04/S01</td>
+<td>再識別推論限制與 SI-19。</td>
+</tr>
+<tr class="even">
+<td>R07/P11/S01</td>
+<td>僅限醫療文字抽查及 SI-19。</td>
+</tr>
+<tr class="odd">
+<td>R07/NA/S01</td>
+<td>去識別成效仍需檢查。</td>
+</tr>
+<tr class="even">
+<td>R07/NA/S04</td>
+<td>§2.4 的資料隱私風險。</td>
+</tr>
+<tr class="odd">
+<td>R07/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="r08-稽核紀錄">R08　稽核紀錄</h2>
+<p>讓日後覆核者能還原當時的條件及拒絕原因。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>A 研究</th>
+<th>與此項功能的關係</th>
+<th>可用範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P03</td>
+<td>僅供參考</td>
+<td>警示研究可引出處理流程問題，無法推算保存日誌的效益。</td>
+</tr>
+<tr class="even">
+<td>P01</td>
+<td>背景理論</td>
+<td>課責功能及日誌的研究分布。</td>
+</tr>
+<tr class="odd">
+<td>P12</td>
+<td>背景理論</td>
+<td>事件與決策證據關聯的架構構想。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>B　官方原則</strong>　S01。AU-3、AU-6、AU-9、AU-11 涵蓋事件內容、覆核、保護與保留。</p>
+<p><strong>C　模擬院規</strong>　明示不保留紀錄為高，練習仍記錄模擬事件。</p>
+<p><strong>實作方式</strong>　逐筆保存假設許可快照、請求與判斷理由並納入報告。另可匯出 CSV 及 JSON，不代表安全儲存。</p>
+<p><strong>適用限制</strong>　頁面清單可以清除，沒有防竄改或長期保存能力。研究的警示成效不能套用於本機清單。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>可填入證據對照</th>
+<th>允許的解釋範圍</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R08/NA/S01</td>
+<td>AU-3、AU-6、AU-9、AU-11 的紀錄管理原則。</td>
+</tr>
+<tr class="even">
+<td>R08/NA/NA</td>
+<td>僅依本院政策，沒有引用外部研究或標準。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="研究適用性與不可推論的主張">研究適用性與不可推論的主張</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>功能或待判定主張</th>
+<th>研究</th>
+<th>分類</th>
+<th>判定理由及應用界線</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>初稿、具體回饋與修訂</td>
+<td>P09</td>
+<td>直接支持</td>
+<td>流程有先例。未證明本案改善率，七項清單自訂。</td>
+</tr>
+<tr class="even">
+<td>Reflection 比較條件</td>
+<td>P06</td>
+<td>直接支持</td>
+<td>檢查回饋來源與初始提示的公平性。不能把同一模型重讀視為獨立審稿。</td>
+</tr>
+<tr class="odd">
+<td>推理修正可能退步</td>
+<td>P10</td>
+<td>直接支持</td>
+<td>限該文基準與模型。程式與人員須檢查改錯的可能。</td>
+</tr>
+<tr class="even">
+<td>人員與模型協作評量</td>
+<td>P13</td>
+<td>僅供參考</td>
+<td>診斷推理與權限申請任務不同。分歧與人工筆記為本專案選擇。</td>
+</tr>
+<tr class="odd">
+<td>申請流程與真人覆核</td>
+<td>P08</td>
+<td>間接支持</td>
+<td>問卷描述審核實務與疑慮。S03 MAP 3.5 提供人工監督治理原則。</td>
+</tr>
+<tr class="even">
+<td>輸出含第三人資訊</td>
+<td>P05</td>
+<td>直接支持</td>
+<td>限模擬紀錄生成與輸出檢視。S04 §2.4 是隱私背景。</td>
+</tr>
+<tr class="odd">
+<td>資料流與條件快照</td>
+<td>P12</td>
+<td>背景理論</td>
+<td>只借用架構概念。S01 AU-3 提供事件內容原則。</td>
+</tr>
+<tr class="even">
+<td>IP 完全比對已足夠</td>
+<td>P12</td>
+<td>不適用</td>
+<td>FHIR 決策紀錄無法驗證院內 IP 清單。S02 反對單以位置建立信任。</td>
+</tr>
+<tr class="odd">
+<td>提示注入辨識成效</td>
+<td>P08、P05</td>
+<td>不適用</td>
+<td>分別是申請調查及輸出洩漏測試。S04 §2.9 描述風險，未測本機篩選。</td>
+</tr>
+<tr class="even">
+<td>72 小時最安全或 IP／VPN 可單獨保證安全</td>
+<td>P07、P12</td>
+<td>缺乏充分證據</td>
+<td>兩篇均未比較這些門檻或保證。R04、R05 與左閉右開區間屬教學。</td>
+</tr>
+<tr class="odd">
+<td>保留日誌就能減少再犯</td>
+<td>P03</td>
+<td>缺乏充分證據</td>
+<td>介入包含警示信，本機無此介入。</td>
+</tr>
+<tr class="even">
+<td>未確認服務商一定會留存資料</td>
+<td>P05</td>
+<td>不適用</td>
+<td>生成文字的內容洩漏無法判定供應商內部行為。</td>
+</tr>
+<tr class="odd">
+<td>去識別後保證安全</td>
+<td>P04、P11</td>
+<td>缺乏充分證據</td>
+<td>漏辨和再識別需分開評估，無通用保證。</td>
+</tr>
+<tr class="even">
+<td>模型必然提升審核品質</td>
+<td>P06、P09、P10、P13</td>
+<td>缺乏充分證據</td>
+<td>跨任務外推不成立。五個案例及程式測試不能替代效益研究。</td>
+</tr>
+<tr class="odd">
+<td>補件快照與逐項差異</td>
+<td>P08</td>
+<td>背景理論</td>
+<td>研究涉及申請缺漏，未試驗比較介面。子項追蹤與待確認分類為專案設計。</td>
+</tr>
+<tr class="even">
+<td>本機、模型初稿與修訂並列</td>
+<td>P06、P09、P10</td>
+<td>間接支持</td>
+<td>用來保留初稿與差異，不能將規則命中等同標準答案。配對欄位、階段與 JSON 由本專案設計。</td>
+</tr>
+</tbody>
+</table></div>
+<p>複製、離線、列印、JSON 格式、申請編號與使用介面屬工程選擇，沒有量測臨床效益。模型和程式的結果一致仍可能同時有誤。人工覆核時應回查申請原值與院規。</p>
+<h2 id="來源索引">來源索引</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>編號</th>
+<th>書目或出版頁</th>
+<th>已核對的命題及限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P01</td>
+<td><a href="https://doi.org/10.1016/j.imu.2024.101552">Access control solutions in electronic health record systems: A systematic review</a></td>
+<td>Cobrado 等（2024）｜20 篇研究分成識別、驗證、授權與課責。ABAC 在樣本中最常見。僅查閱摘要，不代表成效排名。</td>
+</tr>
+<tr class="even">
+<td>P02</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/28875052/">Prevalence of Sharing Access Credentials in Electronic Medical Records</a></td>
+<td>Hassidim 等（2017）｜第一題 299 名填答者中 220 人自陳曾取得他人憑證。未測試禁用共用帳號的成效。</td>
+</tr>
+<tr class="odd">
+<td>P03</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35416994/">Effectiveness of Email Warning on Reducing Hospital Employees’ Unauthorized Access to Protected Health Information A Nonrandomized Controlled Trial</a></td>
+<td>Jiang 等（2022）｜單中心警示組與對照組再犯各為 4/219、90/225。方法文字有疑點。僅供探討警示介入，無法估算日誌效果。</td>
+</tr>
+<tr class="even">
+<td>P04</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/22164229/">A Systematic Review of Re-Identification Attacks on Health Data</a></td>
+<td>El Emam 等（2011，2015 更正利益揭露）｜14 次再識別嘗試僅兩次依既有標準處理，其中一項為健康資料。無法估計任一新資料集的風險。</td>
+</tr>
+<tr class="odd">
+<td>P05</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/41988159/">Evaluating privacy leakages in LLM-driven ambient clinical documentation</a></td>
+<td>Chim 等（2026）｜六個受測模型在模擬臨床紀錄生成中均曾洩露第三人資訊。隱私提示未完全消除洩漏。未測平台留存或提示注入。</td>
+</tr>
+<tr class="even">
+<td>P06</td>
+<td><a href="https://aclanthology.org/2024.tacl-1.78/">When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs</a></td>
+<td>Kamoi 等（2024）｜批判性回顧指出回饋品質與基準提示可改變結論，特別質疑部分 Self-Refine 初始提示的公平性。</td>
+</tr>
+<tr class="odd">
+<td>P07</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/27722981/">Access control and privilege management in electronic health record: a systematic literature review</a></td>
+<td>Jayabalan 與 O’Daniel（2016）｜病歷權限研究把時間與空間等情境加入角色模型。僅查閱摘要。</td>
+</tr>
+<tr class="even">
+<td>P08</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/37192473/">Achieving Procedural Parity in Managing Access to Genomic and Related Health Data: A Global Survey of Data Access Committee Members</a></td>
+<td>Lawson 等（2024）｜35 名問卷填答者有 25 人勾選缺件為延誤原因。分母是人，不能推算缺件率或補件成效。</td>
+</tr>
+<tr class="odd">
+<td>P09</td>
+<td><a href="https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html">Self-Refine: Iterative Refinement with Self-Feedback</a></td>
+<td>Madaan 等（2023）｜七類任務測試生成、回饋、修訂。改善幅度依任務而變，部分比較未進步。須與 P06、P10 對讀。</td>
+</tr>
+<tr class="even">
+<td>P10</td>
+<td><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html">Large Language Models Cannot Self-Correct Reasoning Yet</a></td>
+<td>Huang 等（2024）｜部分推理測試在無外部正誤訊號時修正後失分，不能外推為所有模型都無法修正。</td>
+</tr>
+<tr class="odd">
+<td>P11</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/42174965/">De-Identification of Free-Text Medical Records Using Large Language Models</a></td>
+<td>Noll 等（2026）｜150 封合成德文醫療信函仍有頁首或頁尾漏辨。未驗證真實中文病歷或附件。</td>
+</tr>
+<tr class="even">
+<td>P12</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/42871199/">Operationalizing clinical artificial intelligence through secure FHIR pipelines: a zero-trust cloud reference architecture for EHR interoperability</a></td>
+<td>Oke（2026）｜提出將用途、範圍、到期與決策紀錄關聯的 FHIR 架構。完整架構未經實證，無特定 IP 或 VPN 效果證據。</td>
+</tr>
+<tr class="odd">
+<td>P13</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/39466245/">Large Language Model Influence on Diagnostic Reasoning A Randomized Clinical Trial</a></td>
+<td>Goh 等（2024）｜診斷推理試驗提供模型後的主要比較未達顯著。僅供參考，不作權限審查或人機協作成效依據。</td>
+</tr>
+<tr class="even">
+<td>P14</td>
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/29159559/">Cerberus, an Access Control Scheme for Enforcing Least Privilege in Patient Cohort Study Platforms A Comprehensive Access Control Scheme Applied to the GENIDA Project – Study of Genetic Forms of Intellectual Disabilities and Autism Spectrum Disorders</a></td>
+<td>Parrend 等（2018 卷年）｜GENIDA 案例按需授權，以熱度矩陣觀察未使用權限，供管理者檢討。未推定會自動回收。</td>
+</tr>
+<tr class="odd">
+<td>S01</td>
+<td><a href="https://csrc.nist.gov/Pubs/sp/800/53/r5/upd1/Final">Security and Privacy Controls for Information Systems and Organizations</a></td>
+<td>NIST SP 800-53 Rev. 5｜5.2.0 控制目錄。須按情境選用與裁適，不等於醫院通用強制規定。</td>
+</tr>
+<tr class="even">
+<td>S02</td>
+<td><a href="https://csrc.nist.gov/pubs/sp/800/207/final">Zero Trust Architecture</a></td>
+<td>NIST SP 800-207 §2.1｜按工作階段與情境評估，不因網路位置自動信任。</td>
+</tr>
+<tr class="odd">
+<td>S03</td>
+<td><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10">Artificial Intelligence Risk Management Framework (AI RMF 1.0)</a></td>
+<td>NIST AI RMF 1.0 §3.6、Part 2｜隱私、治理、情境、衡量及管理。MAP 3.5 提及人工監督程序。</td>
+</tr>
+<tr class="even">
+<td>S04</td>
+<td><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile</a></td>
+<td>NIST AI 600-1 §2.4、§2.9｜生成式 AI 的資料隱私與資訊安全，包括提示注入風險。屬自願性指引。</td>
+</tr>
+<tr class="odd">
+<td>S05</td>
+<td><a href="https://csrc.nist.gov/glossary/term/least_privilege">Least privilege</a></td>
+<td>NIST CSRC Glossary｜least privilege，限於完成任務所需的權限。</td>
+</tr>
+</tbody>
+</table></div>
+<p>延伸閱讀有<a href="academic-audit.html">完整審查表</a>、<a href="corrected-references.html">校訂書目</a>、<a href="verification.html">全文與卷期定位</a>及<a href="search-log.html">檢索紀錄</a>。</p>
+</main></body></html>

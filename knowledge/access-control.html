@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>身分、來源與有效期｜R02、R04、R05｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="身分來源與有效期r02r04r05">身分、來源與有效期｜R02、R04、R05</h1>
+<h2 id="為什麼同一團隊要分帳號">為什麼同一團隊要分帳號</h2>
+<p><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf">S01，NIST SP 800-53 Rev. 5</a> 的 AC-2 涵蓋帳號管理，IA-2 談組織使用者的身分識別與驗證，AC-3 談依授權執行存取控制。P02 的問卷顯示醫療人員間確實可能交付憑證，應另查共用原因與申請障礙。P01 的摘要說明身分、授權與課責之間的關係。P02 的自陳現象支持追問流程障礙。S01 AC-2(9) 討論在組織所定條件下使用共用或群組帳號，本院的個別帳號要求更嚴。</p>
+<p>本院 R02 要求每人有自己的帳號。五人各用個別帳號有助區分操作人，還需驗證身分和檢查紀錄，同一組帳密由五人輪流使用則難以歸責。表單只收負責人的虛構代號與使用人數。人工承辦時另核名冊、角色及離組停用時間。不要向模型提供真實名單、密碼或金鑰。</p>
+<h2 id="時間與來源怎麼檢查">時間與來源怎麼檢查</h2>
+<p><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf">S02，NIST SP 800-207 §2.1</a> 討論按工作階段評估、依動態情境決定存取及避免只依網路位置建立信任。教學用的固定 IP 比對只是其中一個條件。</p>
+<ul>
+<li>R04 一般研究以 72 小時為上限。短效授權只涵蓋必要工作時段。超時只填「待補」等佔位詞依 R04 退補。超時須解釋工作量、分段處理可行性及預計完成日，交由人工專案審查。不可用連續申請規避審查。到期停止，續用須重新提出。</li>
+<li>R05 申請選擇指定院內 IP 或指定研究 VPN，承辦人仍要確認適用工作站與來源清單。申請選「無來源限制」時要求先限縮來源。</li>
+<li>模擬器使用一張獨立的教學許可單。必須有正確時間區間，個別帳號去除首尾空白後大小寫完全相符，範例 IPv4 完全一致，且操作等於許可動作。任一不符即拒絕，列出全部可判斷的原因。只接受 192.0.2.x、198.51.100.x、203.0.113.x，x 為 0–255 且不補零。無實際 IP 偵測、VPN 或登入。</li>
+<li>模擬器只核對既定條件。可手動設置不同時長與單一操作，演練假設已有人工例外的情境。R03、R04 的申請審查不會因此變動。</li>
+</ul>
+<h2 id="三天授權單">三天授權單</h2>
+<p>9 月 29 日 09:00 至 10 月 2 日 09:00 共 72 小時。令 t 為模擬存取時間，必須滿足 <strong>開始 ≤ t &lt; 結束</strong>。其餘條件相同時，開始時刻與 10 月 2 日 08:59 符合，09:00 整與 10:02 都拒絕。這個邊界由本專案決定。</p>
+<p>另見 <a href="review-policy.html">判定表</a>、<a href="least-privilege.html">權限</a>、<a href="audit-logs.html">事件覆核</a> 與 <a href="../references/verification.html">P01、P02</a>。</p>
+<h2 id="證據與適用限制">證據與適用限制</h2>
+<p>P07 的回顧涉及時空情境，P12 提議將目的、到期、資源範圍與決策關聯。前者僅查閱摘要，後者是架構提案。S01 AC-2(2) 涉及依組織自訂時間自動移除或停用暫時與緊急帳號，本專案借用到期管理概念，將 72 小時訂為研究申請的一般上限。更換帳號、來源或操作必須重新比較，不能只看時間。</p>
+<p>參見<a href="../references/evidence-matrix.html">證據對照表</a>與<a href="../references/verification.html">查證範圍</a>。</p>
+<p>P12 不用於判定 IP 或 VPN。R05 可用 R05/NA/S02 說明位置的限制。R04 若只解釋本院的 72 小時門檻可用 R04/NA/NA。P07 只提供時間與位置背景。短時段無法排除期限內的誤用。</p>
+<p>邊界練習可一鍵帶入開始前一分、剛好開始、開始後一分、截止前一分、剛好截止及截止後一分，再執行模擬。時段若只有一分鐘，開始後一分已等於截止。</p>
+</main></body></html>

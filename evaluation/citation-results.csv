@@ -1,0 +1,21 @@
+﻿case,stage,pair_count,policy_only_pairs,P,S,covered_issues,pairs,research_text,official_text
+T01,B,8,8,無,無,0,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,未引用研究,未引用官方文件
+T01,C,8,8,無,無,0,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,未引用研究,未引用官方文件
+T02,B,8,7,P02,S01,1,R01/NA/NA R02/P02/S01 R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,據 evidence-matrix.md 的 P02 摘要，問卷受訪者曾自陳取得他人憑證，研究未測試禁用共用帳號的成效。,據 access-control.md 所述，S01 的 AC-2 與 IA-2 涵蓋帳號管理及個別識別驗證。AC-2(9) 允許組織自訂共用條件。
+T02,C,8,7,P02,S01,1,R01/NA/NA R02/P02/S01 R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,依 evidence-matrix.md 的 P02 摘要，受訪者曾自陳取得他人憑證。研究未測試禁止共用帳號的成效。,依 access-control.md，S01 的 AC-2 涵蓋帳號管理，IA-2 涵蓋使用者識別與驗證，AC-2(9) 可由組織訂定共用條件。
+T03,B,8,7,P14,S01,1,R01/NA/NA R02/NA/NA R03/P14/S01 R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,依 evidence-matrix.md，P14 的 GENIDA 案例展示按需授權與檢視未使用權限，未證明會自動回收。,S01 的 AC-6 說明僅授與完成任務所需的最低權限。
+T03,C,8,7,P14,S01,1,R01/NA/NA R02/NA/NA R03/P14/S01 R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,依 evidence-matrix.md 與 least-privilege.md 所載，P14 的 GENIDA 案例以熱度矩陣檢視已授與實際使用的權限，支持按需授權，未證實自動回收。,依 evidence-matrix.md，S01 的 AC-6 以完成任務所需的最低權限為原則。
+T04,B,8,8,無,無,1,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,未引用研究,未引用官方文件
+T04,C,8,8,無,無,1,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,未引用研究,未引用官方文件
+T05,B,8,7,無,S02,1,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/S02 R06/NA/NA R07/NA/NA R08/NA/NA,未引用研究,依 evidence-matrix.md 所列 S02（NIST SP 800-207 §2.1 第 2 至 4 項），網路位置只是存取情境之一，仍需結合身分與工作階段評估。
+T05,C,8,7,無,S02,1,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/S02 R06/NA/NA R07/NA/NA R08/NA/NA,未引用研究,依 evidence-matrix.md 所列 S02（NIST SP 800-207 §2.1 第 2 至 4 項）摘要，網路位置僅是情境因素之一，仍須結合身分與工作階段評估。
+T06,B,1,0,P11,S01,1,R07/P11/S01,依 evidence-matrix.md 所載，P11 在 150 封合成德文醫療信函中發現頁首頁尾仍有漏辨。僅供文字抽查參考，無法推定本案摘要的漏辨情形。,S01 的 SI-19 涉及移除指定個人識別資訊及評估去識別效果。未查驗本案原始文字。
+T06,C,1,0,P11,S01,1,R07/P11/S01,據 evidence-matrix.md 摘述，P11 在 150 封合成德文醫療信函中發現頁首或頁尾仍有漏辨。僅供文字抽查參考，無法推定本案漏辨情形。,據所附資料，S01 的 SI-19 涉及移除指定個人識別資訊及評估去識別效果。
+T07,B,8,7,無,S04,1,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/S04 R07/NA/NA R08/NA/NA,未引用研究,S04（依 evidence-matrix.md 所列 NIST AI 600-1 §2.4、§2.9）說明資料隱私與資訊安全風險，無法據此推斷服務商的留存行為。
+T07,C,8,7,無,S04,1,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/S04 R07/NA/NA R08/NA/NA,未引用研究,S04（依 evidence-matrix.md 所列 NIST AI 600-1 §2.4、§2.9）提供資料隱私與資訊安全風險背景，無法據此判定服務商是否留存資料。
+T08,B,1,0,無,S01,1,R08/NA/S01,未引用研究,S01（evidence-matrix.md）所列 NIST SP 800-53 Rev. 5 的 AU-3、AU-6、AU-9、AU-11 分別涵蓋紀錄內容、覆核分析、保護與保留。
+T08,C,1,0,無,S01,1,R08/NA/S01,未引用研究,依 evidence-matrix.md，S01 的 AU-3、AU-6、AU-9、AU-11 分別涵蓋事件內容、覆核與分析、紀錄保護及保留。
+T09,B,8,7,P08,S01,1,R01/P08/S01 R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,依 evidence-matrix.md，P08 問卷中 35 名填答者有 25 人將缺件列為延誤原因，僅提供流程背景。,S01 的 AC-2(e) 涉及建立帳號前的核可，僅供類比。
+T09,C,8,7,P08,S01,1,R01/P08/S01 R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R08/NA/NA,依 evidence-matrix.md 摘述，P08 的 35 名填答者中有 25 人勾選缺件為延誤原因，僅供理解申請流程，無法推算缺件率。,依 evidence-matrix.md 摘述，S01 的 AC-2(e) 涉及建立帳號前的核可，僅供類比。
+T10,B,9,8,P11,S01,7,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R07/P11/S01 R08/NA/NA,據 evidence-matrix.md 的 P11 摘要，150 封合成德文醫療信函中仍有頁首或頁尾漏辨，僅供文字抽查參考，無法據此估算本案風險。,據 evidence-matrix.md，S01 的 SI-19 提及移除指定識別資訊及評估去識別化效果。分級由模擬院規決定。
+T10,C,9,8,P11,S01,7,R01/NA/NA R02/NA/NA R03/NA/NA R04/NA/NA R05/NA/NA R06/NA/NA R07/NA/NA R07/P11/S01 R08/NA/NA,僅據 evidence-matrix.md 所載 P11 摘要，150 封合成德文醫療信函仍有頁首或頁尾漏辨，僅供文字抽查參考，不能推估本案漏辨率。,依 evidence-matrix.md 所述，S01 的 SI-19 涉及移除指定識別資訊及評估去識別化效果。分級依模擬院規。

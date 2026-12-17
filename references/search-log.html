@@ -1,0 +1,205 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>搜尋與篩選紀錄｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="搜尋與篩選紀錄">搜尋與篩選紀錄</h1>
+<h2 id="2026-12-16-v2-審查依據連結與覆核設計">2026-12-16　v2 審查依據連結與覆核設計</h2>
+<p>本次以 v1.2 既有 19 筆來源為母集合，逐項核對網頁連結，沒有擴充研究樣本或重做系統性回顧。核對後保留全部來源及相同編號。<a href="source-links.json">連結目錄</a> 提供網址與題名，<a href="evidence-matrix.html">矩陣</a> 提供可點選索引與適用範圍。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>對象</th>
+<th>實際檢查</th>
+<th>結果與限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>13 篇有 DOI 的研究與 S01–S04</td>
+<td>依 <a href="id-checks.json">查證資料</a> 中的識別碼，重新取回 17 筆 Crossref Works 紀錄，逐一比對題名與 DOI</td>
+<td>17 筆均相符。可核對識別，不能保證出版商全文開放</td>
+</tr>
+<tr class="even">
+<td>P02、P03、P04、P05、P07、P08、P11、P12、P13、P14</td>
+<td>依 PMID 重新取得 NCBI EFetch PubMed XML，逐筆比較 ArticleId 的 DOI 及網頁目的地的 PMID</td>
+<td>10 組相符。部分 PubMed 網頁顯示瀏覽器驗證，未把驗證頁視為原文</td>
+</tr>
+<tr class="odd">
+<td>P01</td>
+<td>以 DOI、電子病歷及題名查 ScienceDirect 出版紀錄與 Crossref</td>
+<td>出版題名、卷及文章號相符。出版頁直接讀取受限，採 DOI 連結。沿用僅摘要層級</td>
+</tr>
+<tr class="even">
+<td>P06、P09、P10</td>
+<td>分別查 ACL Anthology、NeurIPS、ICLR 官方文章頁，並重讀正式論文。查找 self-correction、feedback、refine、fair comparison 與 intrinsic self-correction</td>
+<td>分開記錄程序先例、提示公平性和覆核可能退步。三篇均未驗證本院規則或實際醫療成效</td>
+</tr>
+<tr class="odd">
+<td>S01–S05</td>
+<td>依 NIST 出版標號與 least privilege 查官方頁面。S01 比對未更新與含勘誤版</td>
+<td>S01 選用含 2020-12-10 勘誤的 Rev. 5 頁，避開原始已被取代的未更新頁。其餘使用 NIST 官方出版頁或詞條</td>
+</tr>
+</tbody>
+</table></div>
+<p>覆核流程的查閱位置可直接對照 <a href="https://proceedings.neurips.cc/paper_files/paper/2023/file/91edff07232fb1b55a505a9e9f6c0ff3-Paper-Conference.pdf">P09 正式論文</a> 的流程與表 1、<a href="https://aclanthology.org/2024.tacl-1.78.pdf">P06 評論</a> 的初始提示比較及 <a href="https://proceedings.iclr.cc/paper_files/paper/2024/file/8b4add8b0aa8749d80a34ca5d941c355-Paper-Conference.pdf">P10 會議論文</a> 表 3。連結核對使用公開書目，未上傳申請或模擬事件。</p>
+<h2 id="2026-12-16-v12-獨立覆核">2026-12-16　v1.2 獨立覆核</h2>
+<p>本次以原收錄清單為固定母集，目的是查證原始來源與用途。沒有以命中數推估相關研究總量。從原目錄取出題名和識別碼後，重新連線取得各資料庫記錄。方法與原版的主題搜尋分開記錄。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>目的</th>
+<th>平台與可重現檢索</th>
+<th>取捨與限制</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>書目身分及異動</td>
+<td>Crossref Works 逐筆輸入 13 個 P DOI、4 個 S DOI 及 P04 更正 DOI。核對 title、subtitle、author、issued、volume、page、article-number、updated-by、update-to、relation。OpenAlex Works 再查 13 個 P DOI</td>
+<td>取得資料見 <a href="id-checks.json">id-checks.json</a>。題名含 HTML 標記時去除格式後判讀。缺更新欄位不表示保證無更正</td>
+</tr>
+<tr class="even">
+<td>PubMed、PMC 與期刊</td>
+<td>NCBI EFetch pubmed XML，PMID 28875052、35416994、22164229、41988159、27722981、37192473、42174965、42871199、39466245、29159559。另查 25880057、38559045、39148822、39910272</td>
+<td>核對 ArticleId、PublicationType、CommentsCorrections 及原始摘要。PMC XML 或 BioC 核對 P02、03、04、05、08、13。P12 用 Frontiers 正式全文。P11 另查章節和卷 DOI</td>
+</tr>
+<tr class="odd">
+<td>更正、撤稿、論戰</td>
+<td>逐一以每篇 DOI，或 P09、P10 的題名加作者，搭配 correction、retraction、erratum、corrigendum、comment、critique。回查 PLOS、JAMA、SAGE、Springer、Frontiers。另查 2024.40969、NCT06208423、Medicaid、email warning</td>
+<td>讀更正原文、比對試驗目的與更新關係，檢查 P06 對 P09 的方法批評。不採無法回到原文的網頁斷言。沒有逐篇完成所有付費評論及所有語言的爭論檢索</td>
+</tr>
+<tr class="even">
+<td>會議論文與預印本</td>
+<td>ACL Anthology 2024.tacl-1.78、NeurIPS 與 ICLR 官方 PDF／BibTeX，OpenReview IkmD3fKBPQ，arXiv 2303.17651、2310.01798，Crossref query.title 搜尋 P10</td>
+<td>P10 未確認正式 DOI，採官方會議網址。OpenReview 直開受驗證畫面限制，主要依 ICLR。預印本不計第二篇</td>
+</tr>
+<tr class="odd">
+<td>原文不足的處理</td>
+<td>ScienceDirect 文章號 101552、OpenAlex W4400698258、Springer 0589-z、0844-y、site:unistra.fr Cerberus GENIDA rights</td>
+<td>P01 以完整摘要位置索引還原，P07 讀出版社摘要，P14 讀出版社摘要及機構全文稿。沒有依搜尋引擎摘句補造證據</td>
+</tr>
+<tr class="even">
+<td>NIST 版次與內容</td>
+<td>NIST CSRC、NIST Publications、NIST 正式 PDF、usnistgov/oscal-content。以 SP 800-53 5.2.0、800-207 §2.1、AI RMF 1.0、AI 600-1、least privilege 搭配 revisions、errata、draft</td>
+<td>核對所用控制及段落。<a href="verification.html">版本與適用範圍</a> 已列出。後續草案沒有取代引用中的正式版本</td>
+</tr>
+<tr class="odd">
+<td>操作說明</td>
+<td><a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt">ChatGPT 專案</a>與 <a href="https://developers.openai.com/codex/guides/agents-md/">Codex AGENTS.md</a></td>
+<td>重查官方專案指令、資料來源及 AGENTS.md 載入說明，僅供 README 操作，不列入 19 筆</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>排除項複核</strong>　另查 <a href="https://pubmed.ncbi.nlm.nih.gov/31156124/">PMID 31156124</a> 的政策協調摘要、<a href="https://doi.org/10.1145/3323233">ACM 10.1145/3323233</a> 的階層式 ABAC 書目、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13354919/">Wang 等</a> 的門禁與讀卡器描述、<a href="https://csrc.nist.gov/pubs/sp/800/188/final">NIST SP 800-188</a> 正式頁摘要。維持原取捨，均非本版正式判據。本輪另查原先未採用的 IEEE 文件號 <a href="https://ieeexplore.ieee.org/document/8282724">8282724</a>、<a href="https://ieeexplore.ieee.org/document/11662272">11662272</a>，直開均遇到瀏覽器驗證，未取得足夠一手資料，仍列未確認候選，不混入已收錄主來源的計數。</p>
+<h2 id="2026-12-15-原始主題檢索紀錄">2026-12-15　原始主題檢索紀錄</h2>
+<p><strong>原版搜尋日期</strong>　2026 年 12 月 15 日，台灣時間。目標是支援一般研究申請審查和生成式 AI 教學。優先採用 2021 年之後正式刊載的原始研究、文獻回顧或國際會議論文。將日期較早、能直接補足問題的研究保留，理由見下表。</p>
+<p><strong>方法</strong>　使用網路檢索搭配站域限制、DOI 與完整題名查找候選。另用 Crossref REST Works、NCBI E-utilities、PMC 全文 XML、OpenAlex API 及正式會議 BibTeX 交叉檢查。IEEE Xplore、ACM DL、JMIR 等是以網站範圍檢索，未登入機構訂閱系統或宣稱逐庫完整搜尋。部分網頁須另循正式開放管道取得。以下為實際搜尋詞組的整理，保留足以重查的詞彙與識別碼。這份定向查找未做雙人篩選或統合分析，不報不可靠的總命中數。</p>
+<h2 id="主題與去留">主題與去留</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>日期</th>
+<th>主題</th>
+<th>平台及關鍵詞</th>
+<th>判斷</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>12/15</td>
+<td>醫療資料存取控制</td>
+<td>PubMed、ScienceDirect，healthcare access control models systematic review</td>
+<td>P01 同時涵蓋授權和課責。PMID 31156124 著重跨系統協調，本版無跨院介接，未納入</td>
+</tr>
+<tr class="even">
+<td>12/15</td>
+<td>EHR 權限</td>
+<td>SpringerLink、PubMed，electronic health record access control privilege management、10.1007/s10916-016-0589-z</td>
+<td>P07 直接描述時間與位置的情境條件，與 P01 補充對照</td>
+</tr>
+<tr class="odd">
+<td>12/15</td>
+<td>申請與審查</td>
+<td>PubMed、PMC、SAGE，data access committee、10.1089/bio.2022.0205</td>
+<td>P08 明列資料缺漏與審查延誤原因</td>
+</tr>
+<tr class="even">
+<td>12/15</td>
+<td>醫療最小權限</td>
+<td>PubMed、SpringerLink，least privilege healthcare、Cerberus GENIDA</td>
+<td>P14 直接涉及研究人員使用世代資料庫，補足專門的權限生命週期</td>
+</tr>
+<tr class="odd">
+<td>12/15</td>
+<td>醫療零信任</td>
+<td>PubMed、Frontiers，zero trust architecture healthcare FHIR、clinical AI authorization</td>
+<td>P12 說明下游使用的再評估。限於架構提案，不採作效度研究</td>
+</tr>
+<tr class="even">
+<td>12/15</td>
+<td>稽核與身分責任</td>
+<td>PubMed、PMC、JAMA、HIR，electronic medical records password sharing、unauthorized access email warning、EHR audit log limitations</td>
+<td>P02、P03 直接涉及共用及不當存取。以就診耗時為主要終點的日誌研究未納入</td>
+</tr>
+<tr class="odd">
+<td>12/15</td>
+<td>醫療生成式 AI 資安</td>
+<td>PubMed、Frontiers，privacy leakage language models clinical notes、ambient clinical documentation</td>
+<td>P05 明確測試生成文字中的第三人隱私，P12 補充流程</td>
+</tr>
+<tr class="even">
+<td>12/15</td>
+<td>LLM 隱私</td>
+<td>USENIX、ACL、PubMed，extracting training data large language models、clinical notes sensitive data</td>
+<td>最終選 P05。模型權重記憶與訓練資料抽取不在本版功能範圍，不把該類研究當外部平台留存證據</td>
+</tr>
+<tr class="odd">
+<td>12/15</td>
+<td>醫療去識別化</td>
+<td>PLOS、SAGE、PubMed，re-identification attacks health data、10.3233/SHTI260291</td>
+<td>納入 P04 與 P11，分別回答再識別研究限制與文本漏辨</td>
+</tr>
+<tr class="even">
+<td>12/15</td>
+<td>自我反思與修正</td>
+<td>NeurIPS、ICLR、OpenReview、ACL、arXiv，Self-Refine iterative refinement、LLM self-correction、2310.01798</td>
+<td>P06、P09、P10 包含不同任務與回饋條件。以正式會議版為準，預印本不重計</td>
+</tr>
+<tr class="odd">
+<td>12/15</td>
+<td>人機協作</td>
+<td>PubMed、PMC，human in the loop AI healthcare、large language model reasoning randomized clinical trial</td>
+<td>P13 只支持協作成效需要獨立評估的研究動機，P08 為審查流程的較直接證據</td>
+</tr>
+<tr class="even">
+<td>12/15</td>
+<td>限時存取</td>
+<td>IEEE Xplore、PubMed、JMIR，time based access control delegation electronic health records、time-limited access、FHIR tokens</td>
+<td>P07、P12 涉及時間、到期與再評估。IEEE 8282724、11662272 無法取得足夠的一手內容核對，沒有引用。JMIR 搜到的急救實體進入情境不符</td>
+</tr>
+<tr class="odd">
+<td>12/15</td>
+<td>ABAC</td>
+<td>PMC、ACM DL、IEEE Xplore、ScienceDirect，attribute-based access control、time location healthcare、hierarchical policies</td>
+<td>P01、P07 與 S02 支持討論多屬性。ACM 10.1145/3323233 為通用階層式政策研究。另篇 I_ABRAC 經全文確認為實體門禁，未採作病歷資料權限證據</td>
+</tr>
+<tr class="even">
+<td>12/15</td>
+<td>官方控制與框架</td>
+<td>NIST CSRC、NIST 出版頁與原文，AC-2(2)、IA-2、AC-6、SI-19、AU-3、SP 800-207 §2.1、AI RMF、AI 600-1、least privilege</td>
+<td>S01–S05。另查 SP 800-188 出版摘要，正式對照集中在 S01 SI-19 及 P04、P11</td>
+</tr>
+<tr class="odd">
+<td>12/15</td>
+<td>更新、撤稿及更正</td>
+<td>Crossref 更新及關聯、PubMed 出版類型與更正連結、PLOS 更正、ICLR 與 NeurIPS 題名搭配 erratum、correction、retraction</td>
+<td>P04 有利益衝突更正，另列 P13 的版本關聯。逐篇範圍與日期差異見 verification.md</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="取捨紀錄">取捨紀錄</h2>
+<ul>
+<li>正式納入 14 篇，10 篇於 2021 至 2026 年出版。保留早期研究 P02（共用憑證問卷）、P04（再識別證據品質及更正）、P07（EHR 情境權限）和 P14（研究平台最小權限實作）。舊研究提供背景，不能代替當代系統效度驗證。</li>
+<li><a href="https://journals.sagepub.com/doi/full/10.1177/20552076261467493">Wang 等的 I_ABRAC 研究</a> 即使使用醫院資料，仍以門禁控制器及讀卡器為主要情境。其效率數字無法直接反映電子病歷審查表現，故排除。</li>
+<li>只取得搜尋摘要片段、無法確認書目或無法讀取完整摘要的候選不列為研究依據。P01 另查 OpenAlex 完整摘要，P07 由 Springer 讀取完整摘要，兩者均只採摘要所載內容。</li>
+<li>期刊版與預印本重複時只保留正式版。P04 更正併入原研究。本次未發現可證明 72 小時最佳、風險分級已校準或本系統可取代真人審查的論文。</li>
+</ul>
+<h2 id="如何更新">如何更新</h2>
+<p>使用 <a href="verification.html">查證紀錄</a> 的 PMID、DOI 或出版頁重新查閱更新。Crossref 可在 <code>https://api.crossref.org/works/</code> 後接 DOI。PubMed 可在文章頁檢查更新、勘誤與撤稿關聯。若發現重要更正，先更新知識庫與 <a href="evidence.json">證據資料</a>，同步檢查受影響院規與示例，重建離線資料並執行測試。不要直接在瀏覽器載入外部文獻。</p>
+</main></body></html>

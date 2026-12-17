@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>v3.0 驗證紀錄｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="v30-驗證紀錄">v3.0 驗證紀錄</h1>
+<p>本頁分開記錄軟體測試和實驗資料檢查。軟體測試通過表示程式符合所測的條件。若要解讀漏判、誤報與跨組差異，請參閱<a href="evaluation-report.html">完整評估報告</a>。</p>
+<h2 id="原專案回歸測試">原專案回歸測試</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>項目</th>
+<th>結果</th>
+<th>可核對內容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>離線資源建置</td>
+<td>通過</td>
+<td>以 <code>python3 tools/build.py --check</code> 確認產物一致</td>
+</tr>
+<tr class="even">
+<td>文件、來源與內部連結</td>
+<td>14 / 14</td>
+<td>文件檢查明細（見原專案）</td>
+</tr>
+<tr class="odd">
+<td>JavaScript 規則、時間邊界與證據</td>
+<td>139 / 139</td>
+<td>規則檢查明細（見原專案）</td>
+</tr>
+<tr class="even">
+<td>原申請頁瀏覽器操作</td>
+<td>119 / 119</td>
+<td>瀏覽器檢查明細（見原專案）</td>
+</tr>
+</tbody>
+</table></div>
+<p>原有五件示例和原規則測試的編號沿用舊版。它們不計入這次的十件實驗申請。上表三個通過數不能加到實驗樣本數或指標分母。</p>
+<h2 id="本次新增評估">本次新增評估</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>檢查</th>
+<th>實際結果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>題目及編號</td>
+<td>10 個不同 MG 編號，申請物件均與原五案不同。三組各自對應同一批申請。</td>
+</tr>
+<tr class="even">
+<td>事前標記及題本</td>
+<td>基準（見原專案）、題本（見原專案）、初審（見原專案）、覆核（見原專案） 及 A 組（見原專案） 的順序與 SHA-256 均符合。題本逐案重建一致。</td>
+</tr>
+<tr class="odd">
+<td>受測輸出</td>
+<td>首輪 A、B、C 各有 10 份。從 30 份原始 JSON 另按「案件 × 規則」逐一重算，240 個判斷中唯一與預期不同的是 A 組 T10 遺漏 R01。</td>
+</tr>
+<tr class="even">
+<td>固定規則重播</td>
+<td>原版 Node.js 引擎重播 10 案均與封存結果相同。原始申請及引擎保留測試時版本。</td>
+</tr>
+<tr class="odd">
+<td>分析檔案</td>
+<td>逐案結果 10 列、逐條結果 240 列、AI 引用紀錄 20 列。重算後與檔案位元組相同。程式同時核對網頁使用的資料及下載內容。</td>
+</tr>
+<tr class="even">
+<td>引用</td>
+<td>B、C 各 67 組均可在許可矩陣中找到，兩階段各覆蓋 15 項問題。來源的主張範圍另見<a href="citation-audit.html">查核表</a>。</td>
+</tr>
+<tr class="odd">
+<td>v2.0 JSON</td>
+<td>10 份合併檔均通過 JSON Schema（見原專案） 的 Draft 2020-12 檢查。於原版表單逐一填回同案原值，各自貼上正確編號的合併檔，10 / 10 可解析顯示。</td>
+</tr>
+<tr class="even">
+<td>評估頁操作</td>
+<td>Chromium 158.0.8127.0 離線。1366 及 390 像素寬各檢查 10 案 × 5 種檢視，100 次顯示成功。兩種尺寸均可重新執行 A。未觀察到頁面例外或對外網路請求。</td>
+</tr>
+<tr class="odd">
+<td>評估頁下載</td>
+<td>兩種尺寸各下載 1 份 CSV 及每案 4 份 JSON，共 82 份逐位元組相同。早期使用本機連結時 JSON 可能在頁面開啟，改用本機 Blob 下載後再驗證。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="重現範圍">重現範圍</h2>
+<ul>
+<li><a href="replay.html">操作說明</a>列出題本、計分和瀏覽器重測方式。核對原始輸出及重新執行 A 只需要 Python 與 Node.js。若要額外執行瀏覽器測試，需 Playwright 及 Chromium。獨立驗證回貼檔可用 Python 的 jsonschema 套件。</li>
+<li>下載整包後可在專案根目錄、首次改動前用 <code>sha256sum -c evaluation/integrity/files.sha256</code> 核對封裝清單。這份清單不包含自身。若自行重跑原專案的測試，原測試程式可能更新測試日期，屆時請改在副本中核對。</li>
+<li>原始時間依執行環境記錄，UTC 和 UTC+08:00 已換算到同一時間基準。摘要可用於比對內容，沒有可信第三方時間戳或不可竄改保證。</li>
+<li>390 像素為瀏覽器模擬視窗，未涵蓋所有實體手機與瀏覽器。開啟結果頁只重讀 B、C。重算數字不會再取得 AI 回答，也無法據此估計重測信度。</li>
+</ul>
+</main></body></html>

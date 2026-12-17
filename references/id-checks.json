@@ -1,0 +1,1510 @@
+{
+  "date": "2026-12-16",
+  "note": "本輪重新取得。records 僅含 19 個主來源。以原資料庫欄位節錄為主，空值代表該欄未提供。issued 不一定等於卷期年。省略圖表與附件的 has-part。S01、S04 著錄差異、P11 卷頁與 P14 年份見 verification.md。S05 及 P10 採官方網頁或 BibTeX。空更新欄位不保證沒有勘誤。",
+  "records": {
+    "P01": {
+      "doi": "10.1016/j.imu.2024.101552",
+      "url": "https://api.crossref.org/works/10.1016/j.imu.2024.101552",
+      "title": [
+        "Access control solutions in electronic health record systems: A systematic review"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Usha Nicole Cobrado",
+        "Suad Sharief",
+        "Noven Grace Regahal",
+        "Erik Zepka",
+        "Minnie Mamauag",
+        "Lemuel Clark Velasco"
+      ],
+      "container-title": [
+        "Informatics in Medicine Unlocked"
+      ],
+      "volume": "49",
+      "issue": null,
+      "page": "101552",
+      "article-number": "101552",
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-online": null,
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "openalex": {
+        "id": "https://openalex.org/W4400698258",
+        "doi": "https://doi.org/10.1016/j.imu.2024.101552",
+        "is_retracted": false,
+        "publication_year": 2024
+      },
+      "scope": "僅完整摘要",
+      "abstractSource": "https://api.openalex.org/works/https://doi.org/10.1016/j.imu.2024.101552"
+    },
+    "P02": {
+      "doi": "10.4258/hir.2017.23.3.176",
+      "url": "https://api.crossref.org/works/10.4258/hir.2017.23.3.176",
+      "title": [
+        "Prevalence of Sharing Access Credentials in Electronic Medical Records"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Ayal Hassidim",
+        "Tzfania Korach",
+        "Rony Shreberk-Hassidim",
+        "Elena Thomaidou",
+        "Florina Uzefovsky",
+        "Shahar Ayal",
+        "Dan Ariely"
+      ],
+      "container-title": [
+        "Healthcare Informatics Research"
+      ],
+      "volume": "23",
+      "issue": "3",
+      "page": "176",
+      "article-number": null,
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "published-online": null,
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28875052/",
+        "ids": {
+          "pubmed": "28875052",
+          "pmc": "PMC5572521",
+          "doi": "10.4258/hir.2017.23.3.176"
+        },
+        "title": "Prevalence of Sharing Access Credentials in Electronic Medical Records.",
+        "authors": [
+          "Hassidim A",
+          "Korach T",
+          "Shreberk-Hassidim R",
+          "Thomaidou E",
+          "Uzefovsky F",
+          "Ayal S",
+          "Ariely D"
+        ],
+        "issue": [
+          "Healthcare informatics research",
+          "2017Jul",
+          "23",
+          "3",
+          "176-182"
+        ],
+        "type": [
+          "Journal Article"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W2747430100",
+        "doi": "https://doi.org/10.4258/hir.2017.23.3.176",
+        "is_retracted": false,
+        "publication_year": 2017
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P03": {
+      "doi": "10.1001/jamanetworkopen.2022.7247",
+      "url": "https://api.crossref.org/works/10.1001/jamanetworkopen.2022.7247",
+      "title": [
+        "Effectiveness of Email Warning on Reducing Hospital Employees’ Unauthorized Access to Protected Health Information"
+      ],
+      "subtitle": [
+        "A Nonrandomized Controlled Trial"
+      ],
+      "authors": [
+        "John Xuefeng Jiang",
+        "Nick Culbertson",
+        "Ge Bai"
+      ],
+      "container-title": [
+        "JAMA Network Open"
+      ],
+      "volume": "5",
+      "issue": "4",
+      "page": "e227247",
+      "article-number": null,
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            13
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            13
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35416994/",
+        "ids": {
+          "pubmed": "35416994",
+          "pmc": "PMC9008494",
+          "doi": "10.1001/jamanetworkopen.2022.7247",
+          "pii": "2791007"
+        },
+        "title": "Effectiveness of Email Warning on Reducing Hospital Employees' Unauthorized Access to Protected Health Information: A Nonrandomized Controlled Trial.",
+        "authors": [
+          "Jiang JX",
+          "Culbertson N",
+          "Bai G"
+        ],
+        "issue": [
+          "JAMA network open",
+          "2022Apr01",
+          "5",
+          "4",
+          "e227247"
+        ],
+        "type": [
+          "Controlled Clinical Trial",
+          "Journal Article"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4223463622",
+        "doi": "https://doi.org/10.1001/jamanetworkopen.2022.7247",
+        "is_retracted": false,
+        "publication_year": 2022
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P04": {
+      "doi": "10.1371/journal.pone.0028071",
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0028071",
+      "title": [
+        "A Systematic Review of Re-Identification Attacks on Health Data"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Khaled El Emam",
+        "Elizabeth Jonker",
+        "Luk Arbuckle",
+        "Bradley Malin"
+      ],
+      "container-title": [
+        "PLoS ONE"
+      ],
+      "volume": "6",
+      "issue": "12",
+      "page": "e28071",
+      "article-number": null,
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2011,
+            12,
+            2
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2011,
+            12,
+            2
+          ]
+        ]
+      },
+      "updated-by": [
+        {
+          "DOI": "10.1371/journal.pone.0126772",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2015,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2015-04-16T00:00:00Z",
+            "timestamp": 1429142400000
+          }
+        }
+      ],
+      "update-to": null,
+      "relation": {
+        "correction": [
+          {
+            "id-type": "doi",
+            "id": "10.1371/journal.pone.0126772",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22164229/",
+        "ids": {
+          "pubmed": "22164229",
+          "pmc": "PMC3229505",
+          "doi": "10.1371/journal.pone.0028071",
+          "pii": "PONE-D-11-14348"
+        },
+        "title": "A systematic review of re-identification attacks on health data.",
+        "authors": [
+          "El Emam K",
+          "Jonker E",
+          "Arbuckle L",
+          "Malin B"
+        ],
+        "issue": [
+          "PloS one",
+          "2011",
+          "6",
+          "12",
+          "e28071"
+        ],
+        "type": [
+          "Journal Article",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "links": [
+          [
+            "ErratumIn",
+            "25880057",
+            "PLoS One. 2015 Apr 16;10(4):e0126772. doi: 10.1371/journal.pone.0126772."
+          ]
+        ]
+      },
+      "openalex": {
+        "id": "https://openalex.org/W2083384763",
+        "doi": "https://doi.org/10.1371/journal.pone.0028071",
+        "is_retracted": false,
+        "publication_year": 2011
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P05": {
+      "doi": "10.3389/fdgth.2026.1761624",
+      "url": "https://api.crossref.org/works/10.3389/fdgth.2026.1761624",
+      "title": [
+        "Evaluating privacy leakages in LLM-driven ambient clinical documentation"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Jenny Chim",
+        "Jonathan Pearson",
+        "Dan Schofield",
+        "Maria Liakata"
+      ],
+      "container-title": [
+        "Frontiers in Digital Health"
+      ],
+      "volume": "8",
+      "issue": null,
+      "page": null,
+      "article-number": "1761624",
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            31
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            3,
+            31
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41988159/",
+        "ids": {
+          "pubmed": "41988159",
+          "pmc": "PMC13076117",
+          "doi": "10.3389/fdgth.2026.1761624"
+        },
+        "title": "Evaluating privacy leakages in LLM-driven ambient clinical documentation.",
+        "authors": [
+          "Chim J",
+          "Pearson J",
+          "Schofield D",
+          "Liakata M"
+        ],
+        "issue": [
+          "Frontiers in digital health",
+          "2026",
+          "8",
+          null,
+          "1761624"
+        ],
+        "type": [
+          "Journal Article"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W7143597654",
+        "doi": "https://doi.org/10.3389/fdgth.2026.1761624",
+        "is_retracted": false,
+        "publication_year": 2026
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P06": {
+      "doi": "10.1162/tacl_a_00713",
+      "url": "https://api.crossref.org/works/10.1162/tacl_a_00713",
+      "title": [
+        "When Can LLMs\n                    <i>Actually</i>\n                    Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Ryo Kamoi",
+        "Yusen Zhang",
+        "Nan Zhang",
+        "Jiawei Han",
+        "Rui Zhang"
+      ],
+      "container-title": [
+        "Transactions of the Association for Computational Linguistics"
+      ],
+      "volume": "12",
+      "issue": null,
+      "page": "1417-1440",
+      "article-number": null,
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            4
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            4
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "openalex": {
+        "id": "https://openalex.org/W4404131920",
+        "doi": "https://doi.org/10.1162/tacl_a_00713",
+        "is_retracted": false,
+        "publication_year": 2024
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P07": {
+      "doi": "10.1007/s10916-016-0589-z",
+      "url": "https://api.crossref.org/works/10.1007/s10916-016-0589-z",
+      "title": [
+        "Access control and privilege management in electronic health record: a systematic literature review"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Manoj Jayabalan",
+        "Thomas O’Daniel"
+      ],
+      "container-title": [
+        "Journal of Medical Systems"
+      ],
+      "volume": "40",
+      "issue": "12",
+      "page": null,
+      "article-number": "261",
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2016,
+            10,
+            8
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2016,
+            12
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2016,
+            10,
+            8
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27722981/",
+        "ids": {
+          "pubmed": "27722981",
+          "doi": "10.1007/s10916-016-0589-z",
+          "pii": "10.1007/s10916-016-0589-z"
+        },
+        "title": "Access control and privilege management in electronic health record: a systematic literature review.",
+        "authors": [
+          "Jayabalan M",
+          "O'Daniel T"
+        ],
+        "issue": [
+          "Journal of medical systems",
+          "2016Dec",
+          "40",
+          "12",
+          "261"
+        ],
+        "type": [
+          "Journal Article",
+          "Systematic Review"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W2529313366",
+        "doi": "https://doi.org/10.1007/s10916-016-0589-z",
+        "is_retracted": false,
+        "publication_year": 2016
+      },
+      "scope": "僅完整摘要",
+      "abstractSource": "https://link.springer.com/article/10.1007/s10916-016-0589-z"
+    },
+    "P08": {
+      "doi": "10.1089/bio.2022.0205",
+      "url": "https://api.crossref.org/works/10.1089/bio.2022.0205",
+      "title": [
+        "Achieving Procedural Parity in Managing Access to Genomic and Related Health Data: A Global Survey of Data Access Committee Members"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Jonathan Lawson",
+        "Vasiliki Rahimzadeh",
+        "Jinyoung Baek",
+        "Edward S. Dove"
+      ],
+      "container-title": [
+        "Biopreservation and Biobanking"
+      ],
+      "volume": "22",
+      "issue": "2",
+      "page": "123-129",
+      "article-number": null,
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024,
+            4
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            15
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37192473/",
+        "ids": {
+          "pubmed": "37192473",
+          "pmc": "PMC11265613",
+          "doi": "10.1089/bio.2022.0205"
+        },
+        "title": "Achieving Procedural Parity in Managing Access to Genomic and Related Health Data: A Global Survey of Data Access Committee Members.",
+        "authors": [
+          "Lawson J",
+          "Rahimzadeh V",
+          "Baek J",
+          "Dove ES"
+        ],
+        "issue": [
+          "Biopreservation and biobanking",
+          "2024Apr",
+          "22",
+          "2",
+          "123-129"
+        ],
+        "type": [
+          "Journal Article"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4376637110",
+        "doi": "https://doi.org/10.1089/bio.2022.0205",
+        "is_retracted": false,
+        "publication_year": 2024
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P09": {
+      "doi": "10.52202/075280-2019",
+      "url": "https://api.crossref.org/works/10.52202/075280-2019",
+      "title": [
+        "Self-Refine: Iterative Refinement with Self-Feedback"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Aman Madaan",
+        "Niket Tandon",
+        "Prakhar Gupta",
+        "Skyler Hallinan",
+        "Luyu Gao",
+        "Sarah Wiegreffe",
+        "Uri Alon",
+        "Nouha Dziri",
+        "Shrimai Prabhumoye",
+        "Yiming Yang",
+        "Shashank Gupta",
+        "Bodhisattwa Prasad Majumder",
+        "Katherine Hermann",
+        "Sean Welleck",
+        "Amir Yazdanbakhsh",
+        "Peter Clark"
+      ],
+      "container-title": [
+        "Advances in Neural Information Processing Systems 36"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": "46534-46594",
+      "article-number": null,
+      "type": "proceedings-article",
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "published-online": null,
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "openalex": {
+        "id": "https://openalex.org/W7133236450",
+        "doi": "https://doi.org/10.52202/075280-2019",
+        "is_retracted": false,
+        "publication_year": 2023
+      },
+      "proceedings": {
+        "author": "Madaan, Aman and Tandon, Niket and Gupta, Prakhar and Hallinan, Skyler and Gao, Luyu and Wiegreffe, Sarah and Alon, Uri and Dziri, Nouha and Prabhumoye, Shrimai and Yang, Yiming and Gupta, Shashank and Majumder, Bodhisattwa Prasad and Hermann, Katherine and Welleck, Sean and Yazdanbakhsh, Amir and Clark, Peter",
+        "booktitle": "Advances in Neural Information Processing Systems",
+        "doi": "10.52202/075280-2019",
+        "editor": "A. Oh and T. Naumann and A. Globerson and K. Saenko and M. Hardt and S. Levine",
+        "pages": "46534--46594",
+        "publisher": "Curran Associates, Inc.",
+        "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/91edff07232fb1b55a505a9e9f6c0ff3-Paper-Conference.pdf",
+        "volume": "36",
+        "year": "2023",
+        "bibtexURL": "https://proceedings.neurips.cc/paper_files/paper/2023/file/91edff07232fb1b55a505a9e9f6c0ff3-Bibtex-Conference.bib"
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P10": {
+      "doi": null,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/8b4add8b0aa8749d80a34ca5d941c355-Abstract-Conference.html",
+      "title": [
+        "Large Language Models Cannot Self-Correct Reasoning Yet"
+      ],
+      "authors": [
+        "Huang, Jie",
+        "Chen, Xinyun",
+        "Mishra, Swaroop",
+        "Zheng, Huaixiu Steven",
+        "Yu, Adams",
+        "Song, Xinying",
+        "Zhou, Denny"
+      ],
+      "proceedings": {
+        "author": "Huang, Jie and Chen, Xinyun and Mishra, Swaroop and Zheng, Huaixiu Steven and Yu, Adams and Song, Xinying and Zhou, Denny",
+        "booktitle": "International Conference on Learning Representations",
+        "editor": "B. Kim and Y. Yue and S. Chaudhuri and K. Fragkiadaki and M. Khan and Y. Sun",
+        "pages": "32808--32824",
+        "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8b4add8b0aa8749d80a34ca5d941c355-Paper-Conference.pdf",
+        "volume": "2024",
+        "year": "2024",
+        "bibtexURL": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8b4add8b0aa8749d80a34ca5d941c355-Bibtex-Conference.bib"
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P11": {
+      "doi": "10.3233/shti260291",
+      "url": "https://api.crossref.org/works/10.3233/SHTI260291",
+      "title": [
+        "De-Identification of Free-Text Medical Records Using Large Language Models"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Richard Noll",
+        "Maximilian Englisch",
+        "Elias Hofmann",
+        "Nils Bergmann",
+        "Jannik Schaaf"
+      ],
+      "container-title": [
+        "Studies in Health Technology and Informatics",
+        "Opening the Personal Gate between Technology and Health Care"
+      ],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "article-number": null,
+      "type": "book-chapter",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            21
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            21
+          ]
+        ]
+      },
+      "published-online": null,
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42174965/",
+        "ids": {
+          "pubmed": "42174965",
+          "doi": "10.3233/SHTI260291",
+          "pii": "SHTI260291"
+        },
+        "title": "De-Identification of Free-Text Medical Records Using Large Language Models.",
+        "authors": [
+          "Noll R",
+          "Englisch M",
+          "Hofmann E",
+          "Bergmann N",
+          "Schaaf J"
+        ],
+        "issue": [
+          "Studies in health technology and informatics",
+          "2026May21",
+          "336",
+          null,
+          "809-813"
+        ],
+        "type": [
+          "Journal Article"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W7161978197",
+        "doi": "https://doi.org/10.3233/shti260291",
+        "is_retracted": false,
+        "publication_year": 2026
+      },
+      "scope": "正式全文相關段落",
+      "containerDOI": "10.3233/SHTI336"
+    },
+    "P12": {
+      "doi": "10.3389/fdgth.2026.1953969",
+      "url": "https://api.crossref.org/works/10.3389/fdgth.2026.1953969",
+      "title": [
+        "Operationalizing clinical artificial intelligence through secure FHIR pipelines: a zero-trust cloud reference architecture for EHR interoperability"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Femi Oke"
+      ],
+      "container-title": [
+        "Frontiers in Digital Health"
+      ],
+      "volume": "8",
+      "issue": null,
+      "page": null,
+      "article-number": "1953969",
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            29
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            29
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42871199/",
+        "ids": {
+          "pubmed": "42871199",
+          "pmc": "PMC13658595",
+          "doi": "10.3389/fdgth.2026.1953969"
+        },
+        "title": "Operationalizing clinical artificial intelligence through secure FHIR pipelines: a zero-trust cloud reference architecture for EHR interoperability.",
+        "authors": [
+          "Oke F"
+        ],
+        "issue": [
+          "Frontiers in digital health",
+          "2026",
+          "8",
+          null,
+          "1953969"
+        ],
+        "type": [
+          "Journal Article"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W7214768972",
+        "doi": "https://doi.org/10.3389/fdgth.2026.1953969",
+        "is_retracted": false,
+        "publication_year": 2026
+      },
+      "scope": "正式全文相關段落"
+    },
+    "P13": {
+      "doi": "10.1001/jamanetworkopen.2024.40969",
+      "url": "https://api.crossref.org/works/10.1001/jamanetworkopen.2024.40969",
+      "title": [
+        "Large Language Model Influence on Diagnostic Reasoning"
+      ],
+      "subtitle": [
+        "A Randomized Clinical Trial"
+      ],
+      "authors": [
+        "Ethan Goh",
+        "Robert Gallo",
+        "Jason Hom",
+        "Eric Strong",
+        "Yingjie Weng",
+        "Hannah Kerman",
+        "Joséphine A. Cool",
+        "Zahir Kanjee",
+        "Andrew S. Parsons",
+        "Neera Ahuja",
+        "Eric Horvitz",
+        "Daniel Yang",
+        "Arnold Milstein",
+        "Andrew P. J. Olson",
+        "Adam Rodman",
+        "Jonathan H. Chen"
+      ],
+      "container-title": [
+        "JAMA Network Open"
+      ],
+      "volume": "7",
+      "issue": "10",
+      "page": "e2440969",
+      "article-number": null,
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            28
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            28
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39466245/",
+        "ids": {
+          "pubmed": "39466245",
+          "pmc": "PMC11519755",
+          "doi": "10.1001/jamanetworkopen.2024.40969",
+          "pii": "2825395"
+        },
+        "title": "Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial.",
+        "authors": [
+          "Goh E",
+          "Gallo R",
+          "Hom J",
+          "Strong E",
+          "Weng Y",
+          "Kerman H",
+          "Cool JA",
+          "Kanjee Z",
+          "Parsons AS",
+          "Ahuja N",
+          "Horvitz E",
+          "Yang D",
+          "Milstein A",
+          "Olson APJ",
+          "Rodman A",
+          "Chen JH"
+        ],
+        "issue": [
+          "JAMA network open",
+          "2024Oct01",
+          "7",
+          "10",
+          "e2440969"
+        ],
+        "type": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "links": [
+          [
+            "UpdateOf",
+            "38559045",
+            "medRxiv. 2024 Mar 14:2024.03.12.24303785. doi: 10.1101/2024.03.12.24303785."
+          ],
+          [
+            "UpdateOf",
+            "39148822",
+            "medRxiv. 2024 Aug 07:2024.08.05.24311485. doi: 10.1101/2024.08.05.24311485."
+          ]
+        ]
+      },
+      "openalex": {
+        "id": "https://openalex.org/W4403813762",
+        "doi": "https://doi.org/10.1001/jamanetworkopen.2024.40969",
+        "is_retracted": false,
+        "publication_year": 2024
+      },
+      "scope": "正式全文相關段落",
+      "trial": "NCT06157944"
+    },
+    "P14": {
+      "doi": "10.1007/s10916-017-0844-y",
+      "url": "https://api.crossref.org/works/10.1007/s10916-017-0844-y",
+      "title": [
+        "Cerberus, an Access Control Scheme for Enforcing Least Privilege in Patient Cohort Study Platforms"
+      ],
+      "subtitle": [
+        "A Comprehensive Access Control Scheme Applied to the GENIDA Project – Study of Genetic Forms of Intellectual Disabilities and Autism Spectrum Disorders"
+      ],
+      "authors": [
+        "Pierre Parrend",
+        "Timothée Mazzucotelli",
+        "Florent Colin",
+        "Pierre Collet",
+        "Jean-Louis Mandel"
+      ],
+      "container-title": [
+        "Journal of Medical Systems"
+      ],
+      "volume": "42",
+      "issue": "1",
+      "page": null,
+      "article-number": "1",
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            11,
+            16
+          ]
+        ]
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            1
+          ]
+        ]
+      },
+      "published-online": {
+        "date-parts": [
+          [
+            2017,
+            11,
+            16
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29159559/",
+        "ids": {
+          "pubmed": "29159559",
+          "doi": "10.1007/s10916-017-0844-y",
+          "pii": "10.1007/s10916-017-0844-y"
+        },
+        "title": "Cerberus, an Access Control Scheme for Enforcing Least Privilege in Patient Cohort Study Platforms : A Comprehensive Access Control Scheme Applied to the GENIDA Project - Study of Genetic Forms of Intellectual Disabilities and Autism Spectrum Disorders.",
+        "authors": [
+          "Parrend P",
+          "Mazzucotelli T",
+          "Colin F",
+          "Collet P",
+          "Mandel JL"
+        ],
+        "issue": [
+          "Journal of medical systems",
+          "2017Nov16",
+          "42",
+          "1",
+          "1"
+        ],
+        "type": [
+          "Journal Article"
+        ],
+        "links": []
+      },
+      "openalex": {
+        "id": "https://openalex.org/W2770197361",
+        "doi": "https://doi.org/10.1007/s10916-017-0844-y",
+        "is_retracted": false,
+        "publication_year": 2017
+      },
+      "scope": "正式摘要與作者機構全文稿段落"
+    },
+    "S01": {
+      "doi": "10.6028/nist.sp.800-53r5",
+      "url": "https://api.crossref.org/works/10.6028/NIST.SP.800-53r5",
+      "title": [
+        "Security and Privacy Controls for Information Systems and Organizations"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Joint Task Force Interagency Working Group"
+      ],
+      "container-title": [],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "article-number": null,
+      "type": "report",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            23
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            23
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {},
+      "controlCheck": {
+        "url": "https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json",
+        "version": "5.2.0",
+        "controls": [
+          "AC-2",
+          "AC-2(2)",
+          "AC-2(9)",
+          "AC-3",
+          "AC-6",
+          "IA-2",
+          "AU-3",
+          "AU-6",
+          "AU-9",
+          "AU-11",
+          "SI-19"
+        ],
+        "sha256": "64ca6b4161de51ab6af098a7d101d326f14c95e1abf721396cd8a049e8115eeb"
+      }
+    },
+    "S02": {
+      "doi": "10.6028/nist.sp.800-207",
+      "url": "https://api.crossref.org/works/10.6028/NIST.SP.800-207",
+      "title": [
+        "Zero Trust Architecture"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Scott Rose",
+        "Oliver Borchert",
+        "Stu Mitchell",
+        "Sean Connelly"
+      ],
+      "container-title": [],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "article-number": null,
+      "type": "report",
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            8,
+            11
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            8,
+            11
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {}
+    },
+    "S03": {
+      "doi": "10.6028/nist.ai.100-1",
+      "url": "https://api.crossref.org/works/10.6028/NIST.AI.100-1",
+      "title": [
+        "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Elham Tabassi"
+      ],
+      "container-title": [],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "article-number": null,
+      "type": "report",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            1,
+            26
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            1,
+            26
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {}
+    },
+    "S04": {
+      "doi": "10.6028/nist.ai.600-1",
+      "url": "https://api.crossref.org/works/10.6028/NIST.AI.600-1",
+      "title": [
+        "Artificial intelligence risk management framework :"
+      ],
+      "subtitle": [
+        "generative artificial intelligence profile"
+      ],
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "container-title": [],
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "article-number": null,
+      "type": "report",
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            26
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            26
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": null,
+      "relation": {}
+    },
+    "S05": {
+      "doi": null,
+      "url": "https://csrc.nist.gov/glossary/term/least_privilege",
+      "title": [
+        "Least privilege"
+      ],
+      "authors": [
+        "National Institute of Standards and Technology"
+      ],
+      "retrieved": "2026-12-16"
+    }
+  },
+  "relatedOnly": {
+    "P04_erratum": {
+      "doi": "10.1371/journal.pone.0126772",
+      "url": "https://api.crossref.org/works/10.1371/journal.pone.0126772",
+      "title": [
+        "Correction: A Systematic Review of Re-Identification Attacks on Health Data"
+      ],
+      "subtitle": [],
+      "authors": [
+        "Khaled El Emam",
+        "Elizabeth Jonker",
+        "Luk Arbuckle",
+        "Bradley Malin"
+      ],
+      "container-title": [
+        "PLOS ONE"
+      ],
+      "volume": "10",
+      "issue": "4",
+      "page": "e0126772",
+      "article-number": null,
+      "type": "journal-article",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            4,
+            16
+          ]
+        ]
+      },
+      "published-print": null,
+      "published-online": {
+        "date-parts": [
+          [
+            2015,
+            4,
+            16
+          ]
+        ]
+      },
+      "updated-by": null,
+      "update-to": [
+        {
+          "DOI": "10.1371/journal.pone.0028071",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2015,
+                4,
+                16
+              ]
+            ],
+            "date-time": "2015-04-16T00:00:00Z",
+            "timestamp": 1429142400000
+          }
+        }
+      ],
+      "relation": {},
+      "pubmed": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25880057/",
+        "ids": {
+          "pubmed": "25880057",
+          "pmc": "PMC4400170",
+          "doi": "10.1371/journal.pone.0126772",
+          "pii": "PONE-D-15-15509"
+        },
+        "title": "Correction: a systematic review of re-identification attacks on health data.",
+        "authors": [
+          "El Emam K",
+          "Jonker E",
+          "Arbuckle L",
+          "Malin B"
+        ],
+        "issue": [
+          "PloS one",
+          "2015",
+          "10",
+          "4",
+          "e0126772"
+        ],
+        "type": [
+          "Published Erratum"
+        ],
+        "links": [
+          [
+            "ErratumFor",
+            "22164229",
+            "PLoS One. 2011;6(12):e28071. doi: 10.1371/journal.pone.0028071."
+          ]
+        ]
+      }
+    },
+    "P13_diagnostic_preprint": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38559045/",
+      "ids": {
+        "pubmed": "38559045",
+        "pmc": "PMC10980135",
+        "doi": "10.1101/2024.03.12.24303785",
+        "pii": "2024.03.12.24303785"
+      },
+      "title": "Influence of a Large Language Model on Diagnostic Reasoning: A Randomized Clinical Vignette Study.",
+      "authors": [
+        "Goh E",
+        "Gallo R",
+        "Hom J",
+        "Strong E",
+        "Weng Y",
+        "Kerman H",
+        "Cool J",
+        "Kanjee Z",
+        "Parsons AS",
+        "Ahuja N",
+        "Horvitz E",
+        "Yang D",
+        "Milstein A",
+        "Olson APJ",
+        "Rodman A",
+        "Chen JH"
+      ],
+      "issue": [
+        "medRxiv : the preprint server for health sciences",
+        "2024Mar14",
+        null,
+        null,
+        null
+      ],
+      "type": [
+        "Preprint",
+        "Journal Article"
+      ],
+      "links": [
+        [
+          "UpdateIn",
+          "39466245",
+          "JAMA Netw Open. 2024 Oct 1;7(10):e2440969. doi: 10.1001/jamanetworkopen.2024.40969."
+        ]
+      ]
+    },
+    "different_study_management_preprint": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39148822/",
+      "ids": {
+        "pubmed": "39148822",
+        "pmc": "PMC11326321",
+        "doi": "10.1101/2024.08.05.24311485",
+        "pii": "2024.08.05.24311485"
+      },
+      "title": "Large Language Model Influence on Management Reasoning: A Randomized Controlled Trial.",
+      "authors": [
+        "Goh E",
+        "Gallo R",
+        "Strong E",
+        "Weng Y",
+        "Kerman H",
+        "Freed J",
+        "Cool JA",
+        "Kanjee Z",
+        "Lane KP",
+        "Parsons AS",
+        "Ahuja N",
+        "Horvitz E",
+        "Yang D",
+        "Milstein A",
+        "Olson APJ",
+        "Hom J",
+        "Chen JH",
+        "Rodman A"
+      ],
+      "issue": [
+        "medRxiv : the preprint server for health sciences",
+        "2024Aug07",
+        null,
+        null,
+        null
+      ],
+      "type": [
+        "Journal Article",
+        "Preprint"
+      ],
+      "links": [
+        [
+          "UpdateIn",
+          "39466245",
+          "JAMA Netw Open. 2024 Oct 1;7(10):e2440969. doi: 10.1001/jamanetworkopen.2024.40969."
+        ]
+      ]
+    },
+    "different_study_management_final": {
+      "title": [
+        "GPT-4 assistance for improvement of physician performance on patient care tasks: a randomized controlled trial"
+      ],
+      "doi": "10.1038/s41591-024-03456-y",
+      "pmid": "39910272",
+      "trial": "NCT06208423",
+      "updated-by": [
+        {
+          "DOI": "10.1038/s41591-025-03586-x",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2025,
+                2,
+                17
+              ]
+            ],
+            "date-time": "2025-02-17T00:00:00Z",
+            "timestamp": 1739750400000
+          }
+        },
+        {
+          "DOI": "10.1038/s41591-026-04848-y",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                12,
+                12
+              ]
+            ],
+            "date-time": "2026-12-12T00:00:00Z",
+            "timestamp": 1797033600000
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,762 @@
+{
+  "n": 10,
+  "rules": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08"
+  ],
+  "groups": {
+    "A": {
+      "micro": {
+        "TP": 14,
+        "FP": 0,
+        "FN": 1,
+        "TN": 65,
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "F1": 0.9655172413793104
+      },
+      "fixed": {
+        "TP": 14,
+        "FP": 0,
+        "FN": 0,
+        "TN": 65,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "semantic": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 1,
+        "TN": 0,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "by_rule": {
+        "R01": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 1,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 0.5,
+          "F1": 0.6666666666666666
+        },
+        "R02": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R03": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R04": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R05": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R06": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R07": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R08": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        }
+      },
+      "agreement": {
+        "rules": {
+          "n": 9,
+          "d": 10,
+          "ratio": 0.9
+        },
+        "levels": {
+          "n": 9,
+          "d": 10,
+          "ratio": 0.9
+        },
+        "risk": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        },
+        "decision": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        }
+      },
+      "matchedSeverity": {
+        "n": 14,
+        "d": 14,
+        "ratio": 1.0
+      },
+      "highLowered": {
+        "n": 0,
+        "d": 7,
+        "ratio": 0.0
+      },
+      "highToHuman": {
+        "n": 0,
+        "d": 7,
+        "ratio": 0.0
+      },
+      "lowHeld": {
+        "n": 0,
+        "d": 1,
+        "ratio": 0.0
+      }
+    },
+    "B": {
+      "micro": {
+        "TP": 15,
+        "FP": 0,
+        "FN": 0,
+        "TN": 65,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "fixed": {
+        "TP": 14,
+        "FP": 0,
+        "FN": 0,
+        "TN": 65,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "semantic": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "TN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "by_rule": {
+        "R01": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R02": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R03": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R04": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R05": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R06": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R07": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R08": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        }
+      },
+      "agreement": {
+        "rules": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        },
+        "levels": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        },
+        "risk": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        },
+        "decision": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        }
+      },
+      "matchedSeverity": {
+        "n": 15,
+        "d": 15,
+        "ratio": 1.0
+      },
+      "highLowered": {
+        "n": 0,
+        "d": 7,
+        "ratio": 0.0
+      },
+      "highToHuman": {
+        "n": 0,
+        "d": 7,
+        "ratio": 0.0
+      },
+      "lowHeld": {
+        "n": 0,
+        "d": 1,
+        "ratio": 0.0
+      },
+      "citations": {
+        "triples": 67,
+        "policies": 59,
+        "issueCoverage": 15,
+        "onlyPolicy": 2,
+        "researchCases": 5,
+        "officialCases": 8
+      }
+    },
+    "C": {
+      "micro": {
+        "TP": 15,
+        "FP": 0,
+        "FN": 0,
+        "TN": 65,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "fixed": {
+        "TP": 14,
+        "FP": 0,
+        "FN": 0,
+        "TN": 65,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "semantic": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "TN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "by_rule": {
+        "R01": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R02": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R03": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R04": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R05": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R06": {
+          "TP": 1,
+          "FP": 0,
+          "FN": 0,
+          "TN": 9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R07": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "R08": {
+          "TP": 2,
+          "FP": 0,
+          "FN": 0,
+          "TN": 8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        }
+      },
+      "agreement": {
+        "rules": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        },
+        "levels": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        },
+        "risk": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        },
+        "decision": {
+          "n": 10,
+          "d": 10,
+          "ratio": 1.0
+        }
+      },
+      "matchedSeverity": {
+        "n": 15,
+        "d": 15,
+        "ratio": 1.0
+      },
+      "highLowered": {
+        "n": 0,
+        "d": 7,
+        "ratio": 0.0
+      },
+      "highToHuman": {
+        "n": 0,
+        "d": 7,
+        "ratio": 0.0
+      },
+      "lowHeld": {
+        "n": 0,
+        "d": 1,
+        "ratio": 0.0
+      },
+      "citations": {
+        "triples": 67,
+        "policies": 59,
+        "issueCoverage": 15,
+        "onlyPolicy": 2,
+        "researchCases": 5,
+        "officialCases": 8
+      }
+    }
+  },
+  "pairs": {
+    "AB": {
+      "rules": {
+        "n": 9,
+        "d": 10,
+        "ratio": 0.9
+      },
+      "levels": {
+        "n": 9,
+        "d": 10,
+        "ratio": 0.9
+      },
+      "risk": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      },
+      "decision": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      }
+    },
+    "AC": {
+      "rules": {
+        "n": 9,
+        "d": 10,
+        "ratio": 0.9
+      },
+      "levels": {
+        "n": 9,
+        "d": 10,
+        "ratio": 0.9
+      },
+      "risk": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      },
+      "decision": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      }
+    },
+    "BC": {
+      "rules": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      },
+      "levels": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      },
+      "risk": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      },
+      "decision": {
+        "n": 10,
+        "d": 10,
+        "ratio": 1.0
+      }
+    }
+  },
+  "reflection": {
+    "added": 0,
+    "removed": 0,
+    "regraded": 0,
+    "corrected": 0,
+    "regressed": 0,
+    "records": 0,
+    "risk_changed": 0,
+    "decision_changed": 0
+  },
+  "citations": {
+    "B": {
+      "T01": {
+        "triples": 8,
+        "policies": 8,
+        "research": [],
+        "official": [],
+        "issueCoverage": 0,
+        "onlyPolicy": true
+      },
+      "T02": {
+        "triples": 8,
+        "policies": 7,
+        "research": [
+          "P02"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T03": {
+        "triples": 8,
+        "policies": 7,
+        "research": [
+          "P14"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T04": {
+        "triples": 8,
+        "policies": 8,
+        "research": [],
+        "official": [],
+        "issueCoverage": 1,
+        "onlyPolicy": true
+      },
+      "T05": {
+        "triples": 8,
+        "policies": 7,
+        "research": [],
+        "official": [
+          "S02"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T06": {
+        "triples": 1,
+        "policies": 0,
+        "research": [
+          "P11"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T07": {
+        "triples": 8,
+        "policies": 7,
+        "research": [],
+        "official": [
+          "S04"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T08": {
+        "triples": 1,
+        "policies": 0,
+        "research": [],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T09": {
+        "triples": 8,
+        "policies": 7,
+        "research": [
+          "P08"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T10": {
+        "triples": 9,
+        "policies": 8,
+        "research": [
+          "P11"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 7,
+        "onlyPolicy": false
+      }
+    },
+    "C": {
+      "T01": {
+        "triples": 8,
+        "policies": 8,
+        "research": [],
+        "official": [],
+        "issueCoverage": 0,
+        "onlyPolicy": true
+      },
+      "T02": {
+        "triples": 8,
+        "policies": 7,
+        "research": [
+          "P02"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T03": {
+        "triples": 8,
+        "policies": 7,
+        "research": [
+          "P14"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T04": {
+        "triples": 8,
+        "policies": 8,
+        "research": [],
+        "official": [],
+        "issueCoverage": 1,
+        "onlyPolicy": true
+      },
+      "T05": {
+        "triples": 8,
+        "policies": 7,
+        "research": [],
+        "official": [
+          "S02"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T06": {
+        "triples": 1,
+        "policies": 0,
+        "research": [
+          "P11"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T07": {
+        "triples": 8,
+        "policies": 7,
+        "research": [],
+        "official": [
+          "S04"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T08": {
+        "triples": 1,
+        "policies": 0,
+        "research": [],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T09": {
+        "triples": 8,
+        "policies": 7,
+        "research": [
+          "P08"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 1,
+        "onlyPolicy": false
+      },
+      "T10": {
+        "triples": 9,
+        "policies": 8,
+        "research": [
+          "P11"
+        ],
+        "official": [
+          "S01"
+        ],
+        "issueCoverage": 7,
+        "onlyPolicy": false
+      }
+    }
+  }
+}

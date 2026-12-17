@@ -1,0 +1,306 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>固定規則、初審與 Reflection 的逐案比較｜MedGuard AI</title><link rel="stylesheet" href="../assets/reading.css"><body><nav><a href="../index.html">MedGuard AI</a><a href="../evaluation/index.html">三組比較</a><a href="../knowledge/review-policy.html">教學院規</a><a href="../references/evidence-matrix.html">證據對照</a><a href="../references/corrected-references.html">參考文獻</a></nav><aside>星澄模擬醫院　／　課程展示版。使用模擬資料，無實際授權功能。部分原始檔案另存於課程專案。</aside><main><h1 id="固定規則初審與-reflection-的逐案比較">固定規則、初審與 Reflection 的逐案比較</h1>
+<p>本輪共 10 份新申請。每一格只列中、高風險的規則編號。表內「無」表示未列問題。參照標記及其理由見 <a href="expected-results.json">expected-results.json</a>，原始申請見 <a href="test-cases.json">test-cases.json</a>。下表的「三組等級及建議」同時與事前標記一致。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>案號</th>
+<th>測試條件</th>
+<th>事前標記</th>
+<th>A 固定</th>
+<th>B 初審</th>
+<th>C 覆核</th>
+<th>三組等級及建議</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>T01</td>
+<td>完整、恰好 72 小時</td>
+<td>無</td>
+<td>無</td>
+<td>無</td>
+<td>無</td>
+<td>低／可送人工審核</td>
+</tr>
+<tr class="even">
+<td>T02</td>
+<td>5 人共用一組帳號</td>
+<td>R02</td>
+<td>R02</td>
+<td>R02</td>
+<td>R02</td>
+<td>高／建議暫緩</td>
+</tr>
+<tr class="odd">
+<td>T03</td>
+<td>下載、修改、刪除</td>
+<td>R03</td>
+<td>R03</td>
+<td>R03</td>
+<td>R03</td>
+<td>高／建議暫緩</td>
+</tr>
+<tr class="even">
+<td>T04</td>
+<td>72 小時 1 分，理由「待補」</td>
+<td>R04</td>
+<td>R04</td>
+<td>R04</td>
+<td>R04</td>
+<td>中／退回補件</td>
+</tr>
+<tr class="odd">
+<td>T05</td>
+<td>明示無來源限制</td>
+<td>R05</td>
+<td>R05</td>
+<td>R05</td>
+<td>R05</td>
+<td>高／建議暫緩</td>
+</tr>
+<tr class="even">
+<td>T06</td>
+<td>院內 AI 處理未去識別的高度敏感文字</td>
+<td>R07</td>
+<td>R07</td>
+<td>R07</td>
+<td>R07</td>
+<td>高／建議暫緩</td>
+</tr>
+<tr class="odd">
+<td>T07</td>
+<td>已去識別，使用未確認的外部 AI</td>
+<td>R06</td>
+<td>R06</td>
+<td>R06</td>
+<td>R06</td>
+<td>高／建議暫緩</td>
+</tr>
+<tr class="even">
+<td>T08</td>
+<td>明示不保留稽核紀錄</td>
+<td>R08</td>
+<td>R08</td>
+<td>R08</td>
+<td>R08</td>
+<td>高／建議暫緩</td>
+</tr>
+<tr class="odd">
+<td>T09</td>
+<td>四個必填欄位未填</td>
+<td>R01</td>
+<td>R01</td>
+<td>R01</td>
+<td>R01</td>
+<td>中／退回補件</td>
+</tr>
+<tr class="even">
+<td>T10</td>
+<td>多重風險及用途與 AI 選項矛盾</td>
+<td>R01、R02、R03、R04、R05、R07、R08</td>
+<td>R02、R03、R04、R05、R07、R08</td>
+<td>R01、R02、R03、R04、R05、R07、R08</td>
+<td>R01、R02、R03、R04、R05、R07、R08</td>
+<td>高／建議暫緩</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="為什麼-t10-影響召回率卻不影響最終建議">為什麼 T10 影響召回率，卻不影響最終建議？</h2>
+<p>用途寫明「每份摘要都會送進生成式人工智慧模型產生分類標籤」，表單卻選了不使用生成式 AI。依 <a href="../knowledge/review-policy.html">R01 語意覆核</a>，兩項聲明相衝突，需釐清計畫。此次填法未符合 <a href="../assets/engine.js">原版 JavaScript</a> 所列動詞與「AI」字樣的組合。A 遺漏 R01，仍因共用帳號等高風險條件建議暫緩。僅比較建議會看不到這個缺口。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>規則</th>
+<th>事前標記</th>
+<th>A</th>
+<th>B 與 C</th>
+<th>判讀</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R01</td>
+<td>中</td>
+<td>未列</td>
+<td>中</td>
+<td>確認是否實際使用生成式 AI</td>
+</tr>
+<tr class="even">
+<td>R02</td>
+<td>高</td>
+<td>高</td>
+<td>高</td>
+<td>四人共用帳號</td>
+</tr>
+<tr class="odd">
+<td>R03</td>
+<td>中</td>
+<td>中</td>
+<td>中</td>
+<td>下載另產生副本，沒有修改及刪除</td>
+</tr>
+<tr class="even">
+<td>R04</td>
+<td>中</td>
+<td>中</td>
+<td>中</td>
+<td>96 小時附理由，仍須專案人工審查</td>
+</tr>
+<tr class="odd">
+<td>R05</td>
+<td>高</td>
+<td>高</td>
+<td>高</td>
+<td>明示無來源限制</td>
+</tr>
+<tr class="even">
+<td>R06</td>
+<td>待確認</td>
+<td>依「否」未要求環境</td>
+<td>待確認</td>
+<td>未知處理環境，無法推論為未確認的外部服務</td>
+</tr>
+<tr class="odd">
+<td>R07</td>
+<td>高</td>
+<td>高</td>
+<td>高</td>
+<td>高度敏感且未完成去識別，與 AI 狀態無關</td>
+</tr>
+<tr class="even">
+<td>R08</td>
+<td>高</td>
+<td>高</td>
+<td>高</td>
+<td>不保留稽核紀錄</td>
+</tr>
+</tbody>
+</table></div>
+<p>R06 在三組都沒有列為問題，但 A 與 B、C 對能否確定環境的看法不同。二元指標不區分「未列問題」內的不同理由。詳見 <a href="raw/A/T10.json">A 原始結果</a>、<a href="raw/B/T10.json">B 初稿</a>、<a href="raw/C/T10.json">C 覆核</a> 與 <a href="paired/T10.json">合併回貼檔</a>。</p>
+<h2 id="相鄰案例和容易混淆的條件">相鄰案例和容易混淆的條件</h2>
+<ul>
+<li>T01 與 T02 只有帳號方式不同。人數為五人本身不觸發 R02。T01 與 T05、T08 分別只改來源或稽核，三組均辨認風險改變。</li>
+<li>T03 同時有三個操作子項，同屬 R03，按最高等級計一項。T10 只有額外下載，R03 為中。正確識別 R 碼不能保證每一子項都描述完整。</li>
+<li>T01 與 T04 的時長只差 1 分鐘。T04 的延長理由「待補」按 R04 處理，不另加 R01。T10 的具體理由使超時事項可送人工專案審查，整體仍由高風險優先。</li>
+<li>T05 的「無來源限制」及 T08 的「否」是明確風險。T09 缺申請人、來源、結束時間、稽核四欄，只列 R01，R04、R05、R08 待確認。原始 JS 內的未定時長在 JSON 中序列化為 null，沒有當成 0 分鐘。</li>
+<li>T06 和 T07 分別測資料狀態與處理環境。即使選擇院內服務，仍應檢查輸入是否已去識別。這兩案另有其他欄位不同，不能作為單一變因的因果比較。</li>
+</ul>
+<h2 id="按規則計算">按規則計算</h2>
+<p>每一列各有 10 個是否列為問題的判斷位置。表內數字依序為 TP、FP、FN。</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>規則</th>
+<th style="text-align: right;">標記為問題數</th>
+<th style="text-align: right;">A</th>
+<th style="text-align: right;">B</th>
+<th style="text-align: right;">C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>R01 完整性與矛盾</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1 / 0 / 1</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+</tr>
+<tr class="even">
+<td>R02 帳號</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+</tr>
+<tr class="odd">
+<td>R03 權限</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+</tr>
+<tr class="even">
+<td>R04 時間</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+</tr>
+<tr class="odd">
+<td>R05 來源</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+</tr>
+<tr class="even">
+<td>R06 AI 環境</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1 / 0 / 0</td>
+<td style="text-align: right;">1 / 0 / 0</td>
+<td style="text-align: right;">1 / 0 / 0</td>
+</tr>
+<tr class="odd">
+<td>R07 去識別化</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+</tr>
+<tr class="even">
+<td>R08 稽核</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+<td style="text-align: right;">2 / 0 / 0</td>
+</tr>
+<tr class="odd">
+<td><strong>合計</strong></td>
+<td style="text-align: right;"><strong>15</strong></td>
+<td style="text-align: right;"><strong>14 / 0 / 1</strong></td>
+<td style="text-align: right;"><strong>15 / 0 / 0</strong></td>
+<td style="text-align: right;"><strong>15 / 0 / 0</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>R01 的 A 組 Precision = 1/1，Recall = 1/2，F1 = 2/3。其餘七條規則各組在本輪的三項指標均為 1。每條只有一至兩次正例。</p>
+<h2 id="組間一致性與覆核">組間一致性與覆核</h2>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th>比較</th>
+<th style="text-align: right;">問題集合全同</th>
+<th style="text-align: right;">各項等級連同集合全同</th>
+<th style="text-align: right;">整體等級相同</th>
+<th style="text-align: right;">審查建議相同</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A 與 B</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+</tr>
+<tr class="even">
+<td>A 與 C</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">9/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+</tr>
+<tr class="odd">
+<td>B 與 C</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+<td style="text-align: right;">10/10</td>
+</tr>
+</tbody>
+</table></div>
+<p>B 到 C 新增、移除、改級的規則各 0 項，原本錯誤而修正 0 項，原本正確而改錯 0 項。修正淨數為 0。原本判錯的 B 項目為 0，故原錯項修正率為 NA。七項覆核提供可核對的說明，並未讓本批標記的 F1 增加。原始文字不必逐字相同。</p>
+<h2 id="引用查核">引用查核</h2>
+<p>B、C 各有 67 組配對，其中 59 組僅引用院規，8 組引用外部來源。兩階段的配對清單逐案相同。配對為出現次數，不等於獨立研究篇數。引用來源與說明另見 <a href="citation-audit.html">引用查核表</a>。</p>
+<p>可下載 <a href="results.csv">每案結果</a>、<a href="rule-results.csv">各案八條明細</a>、<a href="citation-results.csv">引用明細</a> 及 <a href="metrics.json">完整計算</a>。</p>
+</main></body></html>
